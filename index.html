@@ -329,6 +329,21 @@ nav{
 .metric-card span{display:block;margin-top:6px;color:var(--silver);font:800 12px/1.45 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase}
 .metric-card p{margin-top:10px;color:var(--muted);font-size:14px;line-height:1.72}
 
+.video-reviews{max-width:1050px;margin-inline:auto}
+.reel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:28px}
+.reel-player{position:relative;overflow:hidden;border-radius:18px;background:#111;aspect-ratio:9/16}
+.reel-player video{display:block;width:100%;height:100%;object-fit:contain}
+.reel-play{position:absolute;inset:0;margin:auto;width:56px;height:56px;border:1px solid #bbb;border-radius:50%;background:white;color:#151515;display:grid;place-items:center;cursor:pointer}
+.reel-play[hidden]{display:none}
+.reel-play::after{content:"";margin-left:4px;border-block:9px solid transparent;border-left:14px solid currentColor}
+.reel-play:focus-visible{outline:3px solid white;outline-offset:4px}
+.reel-card h3{font-family:inherit;font-weight:600;font-size:1.18rem;line-height:1.35;margin:14px 0 8px}
+.reel-link{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #aaa;border-radius:999px;color:#161616;background:white;font-weight:600;text-decoration:none}
+.reel-link:hover{text-decoration:underline}
+@media(max-width:700px){
+  .reel-grid{grid-template-columns:minmax(0,350px);justify-content:center;gap:32px}
+  .video-reviews .section-title,.reel-card{text-align:center}
+}
 .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
 .review-card{border:1px solid var(--line);border-radius:26px;background:#fff;padding:28px;box-shadow:none}
 .review-stars{color:var(--red);letter-spacing:3px;font-size:15px;margin-bottom:14px}
@@ -1458,6 +1473,38 @@ footer{padding:30px 0 46px}
   </div>
 </section>
 
+<section class="section" id="video-reviews" aria-labelledby="video-review-title">
+  <div class="container video-reviews">
+    <h2 class="section-title" id="video-review-title">Customer Video Reviews</h2>
+    <div class="reel-grid">
+      <article class="reel-card">
+        <div class="reel-player">
+          <video controls playsinline preload="none" poster="assets/images/reviews/DfCwNMpBQVX.jpg" src="assets/videos/reviews/DfCwNMpBQVX.mp4" aria-label="Working with John"></video>
+          <button class="reel-play" type="button" aria-label="Play review: Working with John" hidden></button>
+        </div>
+        <h3>Working with John</h3>
+        <a class="reel-link" href="https://www.instagram.com/reel/DfCwNMpBQVX/" target="_blank" rel="noopener" aria-label="View Working with John on Instagram">View on Instagram</a>
+      </article>
+      <article class="reel-card">
+        <div class="reel-player">
+          <video controls playsinline preload="none" poster="assets/images/reviews/Df-MxMDBS57.jpg" src="assets/videos/reviews/Df-MxMDBS57.mp4" aria-label="Buying a car at Car Craft"></video>
+          <button class="reel-play" type="button" aria-label="Play review: Buying a car at Car Craft" hidden></button>
+        </div>
+        <h3>Buying a car at Car Craft</h3>
+        <a class="reel-link" href="https://www.instagram.com/reel/Df-MxMDBS57/" target="_blank" rel="noopener" aria-label="View Buying a car at Car Craft on Instagram">View on Instagram</a>
+      </article>
+      <article class="reel-card">
+        <div class="reel-player">
+          <video controls playsinline preload="none" poster="assets/images/reviews/DfVBexZBja9.jpg" src="assets/videos/reviews/DfVBexZBja9.mp4" aria-label="Choosing a body shop"></video>
+          <button class="reel-play" type="button" aria-label="Play review: Choosing a body shop" hidden></button>
+        </div>
+        <h3>Choosing a body shop</h3>
+        <a class="reel-link" href="https://www.instagram.com/reel/DfVBexZBja9/" target="_blank" rel="noopener" aria-label="View Choosing a body shop on Instagram">View on Instagram</a>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="reviews">
   <div class="container">
     <h2 class="section-title">Customer Reviews</h2>
@@ -1714,6 +1761,25 @@ document.querySelectorAll('.compare').forEach(setupCompare);
 </script>
 <script>
   window.CARCRAFT_CONVEX_URL = "https://elated-bee-109.convex.cloud"
+</script>
+<script>
+const reviewPlayers = document.querySelectorAll('.reel-player video');
+for (const video of reviewPlayers) {
+  const button = video.nextElementSibling;
+  video.controls = false;
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    button.hidden = true;
+    video.controls = true;
+    video.focus();
+    video.play().catch(() => { video.controls = true; });
+  });
+  video.addEventListener('play', () => {
+    for (const other of reviewPlayers) {
+      if (other !== video) other.pause();
+    }
+  });
+}
 </script>
 <script src="secure-transport.js?v=20261008-1"></script>
 <script src="estimate-photos.js?v=20261008-2"></script>
