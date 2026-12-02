@@ -34,3 +34,25 @@
 .footer-col ul, .policy-services {list-style: none; padding: 0}
 .policy-services {display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0}
 .policy-services a {color: inherit}
+
+/* Section boundaries stay stronger than the dividers inside each section. */
+:root {
+  --section-border: #888;
+  --row-border: #aaa;
+}
+body > section + .section,
+.hero + .damage-ai-section,
+.repair-details section {
+  border-top: 1px solid var(--section-border);
+}
+.damage-ai-section {border-bottom-color: var(--section-border)}
+.rental-partner {padding-bottom: 26px}
+.hero-shell, .damage-ai-card, .rental-partner-card, .case-card,
+.story-panel, .metrics-panel, .owner-wrap, .review-card, .review-banner,
+.cash-repair-panel, .contact-wrap, .inventory-card, .address-wrap,
+.panel, .mini-card, .notice-card, .rate-panel, .policy-card, .card {
+  border-color: var(--section-border);
+}
+.shop-services, .shop-services details, .faq-list, .faq-item {
+  border-color: var(--row-border);
+}
