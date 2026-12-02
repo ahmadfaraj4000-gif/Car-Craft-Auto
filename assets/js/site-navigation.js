@@ -60,13 +60,11 @@
   });
   dialog.addEventListener('keydown', event => {
     if (event.key !== 'Tab') return;
-    const controls = dialog.querySelectorAll('a,button');
-    const first = controls[0], last = controls[controls.length - 1];
-    if (event.shiftKey && document.activeElement === first) {
-      event.preventDefault(); last.focus();
-    } else if (!event.shiftKey && document.activeElement === last) {
-      event.preventDefault(); first.focus();
-    }
+    const controls = Array.from(dialog.querySelectorAll('a,button'));
+    const current = controls.indexOf(document.activeElement);
+    const step = event.shiftKey ? -1 : 1;
+    event.preventDefault();
+    controls[(current + step + controls.length) % controls.length].focus();
   });
   mobile.addEventListener('change', () => { if (!mobile.matches) dismiss(); });
   window.addEventListener('pagehide', dismiss);
