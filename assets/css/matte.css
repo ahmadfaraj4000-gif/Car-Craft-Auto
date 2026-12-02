@@ -28,9 +28,6 @@
   --shadow: none;
   --shadow-soft: none;
 }
-@media (min-width:901px) and (min-height:541px) {
-  :root {--red-rgb: 178, 24, 12; --red-hover: #93140a}
-}
 .btn, .address-btn, .rental-partner-link, .link-btn, .actions a, .nav-links a.nav-estimate {
   border-radius: 999px;
   font: 800 15px/1.25 'Barlow', system-ui, sans-serif;
