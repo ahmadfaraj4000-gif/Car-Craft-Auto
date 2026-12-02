@@ -336,12 +336,13 @@ nav{
 .reel-play[hidden]{display:none}
 .reel-play::after{content:"";margin-left:4px;border-block:9px solid transparent;border-left:14px solid currentColor}
 .reel-play:focus-visible{outline:3px solid white;outline-offset:4px}
+.reel-card{text-align:center}
 .reel-card h3{font-family:inherit;font-weight:600;font-size:1.18rem;line-height:1.35;margin:14px 0 8px}
 .reel-link{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #aaa;border-radius:999px;color:#161616;background:white;font-weight:600;text-decoration:none}
-.reel-link:hover{text-decoration:underline}
+.reel-link:hover,.reel-link:focus-visible{background:#161616;color:white;border-color:#161616;text-decoration:none}
 @media(max-width:700px){
   .reel-grid{grid-template-columns:minmax(0,1fr);gap:40px}
-  .video-reviews .section-title,.reel-card{text-align:center}
+  .video-reviews .section-title{text-align:center}
 }
 .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
 .review-card{border:1px solid var(--line);border-radius:26px;background:#fff;padding:28px;box-shadow:none}
