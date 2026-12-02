@@ -1,10 +1,10 @@
 :root {
-  --site-bg: #f5f4f1;
-  --bg: #f5f4f1;
-  --panel-2: #f4f3f0;
-  --panel-3: #eeede9;
-  --red: #853b35;
-  --red-bright: #853b35;
+  --site-bg: #fafbfc;
+  --bg: #fafbfc;
+  --panel-2: #f7f8f9;
+  --panel-3: #f0f2f4;
+  --red: #aa4238;
+  --red-bright: #aa4238;
   --shadow: none;
   --shadow-soft: none;
 }
@@ -20,15 +20,15 @@
   color: white;
 }
 .btn-primary:hover, .nav-links a.nav-estimate:hover, .link-primary:hover {
-  background: #6b302b;
+  background: #92392f;
   color: white;
 }
 .btn-secondary, .address-btn, .rental-partner-link {
-  background: #f6f5f2;
-  border: 1px solid #c5c2bb;
+  background: #ffffff;
+  border: 1px solid #c7cdd2;
   color: #302f2c;
 }
-.btn-secondary:hover, .address-btn:hover, .rental-partner-link:hover {background: #e9e7e1; color: #252421}
+.btn-secondary:hover, .address-btn:hover, .rental-partner-link:hover {background: #f1f3f5; color: #252421}
 :is(a,button,input,textarea,select,[tabindex]):focus-visible {outline: 3px solid #54758a; outline-offset: 3px}
 .service-content {justify-content: flex-end}
 .service-link span, .owner-photo-badge, .faq-item.open .faq-q span:last-child {color: white}

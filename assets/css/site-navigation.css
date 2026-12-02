@@ -1,7 +1,7 @@
 .site-bar, #site-menu {font-family:'Barlow',system-ui,sans-serif;box-sizing:border-box}
-.site-bar {position:sticky;top:0;z-index:10001;background:#222221;color:white;display:none;width:100%;flex:none}
+.site-bar {position:sticky;top:0;z-index:10001;background:#2c3034;color:white;display:none;width:100%;flex:none}
 .site-bar.with-desktop-nav {display:block}
-.site-social {display:flex;align-items:center;justify-content:center;background:#343331;color:#fff}
+.site-social {display:flex;align-items:center;justify-content:center;background:#404549;color:#fff}
 .site-social a,.site-home,.site-menu-trigger,.site-menu-close {display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:44px;min-height:44px}
 .site-social a {color:inherit}
 .site-social svg {width:18px;height:18px}
@@ -14,9 +14,9 @@
 .site-menu-close::before,.site-menu-close::after {content:'';position:absolute;transform:rotate(45deg)}
 .site-menu-close::after {transform:rotate(-45deg)}
 .site-menu-row {display:flex;align-items:center;justify-content:space-between;flex:none;height:64px;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));box-sizing:border-box}
-#site-menu {position:fixed;inset:0;margin:0;border:0;padding:calc(44px + env(safe-area-inset-top)) 0 0;width:100%;height:100vh;height:100dvh;max-width:none;max-height:none;background:#222221;color:white;overflow:hidden}
+#site-menu {position:fixed;inset:0;margin:0;border:0;padding:calc(44px + env(safe-area-inset-top)) 0 0;width:100%;height:100vh;height:100dvh;max-width:none;max-height:none;background:#2c3034;color:white;overflow:hidden}
 #site-menu[open] {display:flex;flex-direction:column}
-#site-menu::backdrop {background:#222221}
+#site-menu::backdrop {background:#2c3034}
 .site-menu-scroll {flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;padding:0 max(16px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(16px,env(safe-area-inset-left))}
 .site-menu-links {flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;padding:14px 0}
 .site-menu-links a {display:flex;align-items:center;justify-content:center;min-height:44px;padding:3px 10px;color:white;text-decoration:none;text-align:center;font:700 clamp(20px,5.8vw,30px)/1.24 'Barlow',system-ui,sans-serif}

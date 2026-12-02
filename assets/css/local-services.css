@@ -5,8 +5,8 @@
   --line:rgba(18,28,45,.10);
   --text:#16202b;
   --muted:#5f6975;
-  --red:#853b35;
-  --red-bright:#853b35;
+  --red:#aa4238;
+  --red-bright:#aa4238;
   --silver:#3f4c59;
   --shadow:0 22px 60px rgba(15,23,42,.10);
   --shadow-soft:0 12px 30px rgba(15,23,42,.08);
@@ -16,7 +16,7 @@
 html{scroll-behavior:smooth}
 body{
   font-family:'Barlow',sans-serif;
-  background:#f5f4f1;
+  background:#fafbfc;
   color:var(--text);
   overflow-x:hidden;
 }
@@ -34,7 +34,7 @@ a{color:inherit}
 nav{
   position:fixed;top:0;left:0;right:0;z-index:1000;
   height:var(--nav-h);
-  background:#222221;
+  background:#2c3034;
   border-bottom:1px solid rgba(255,255,255,.08);
   box-shadow:none;
 }
@@ -62,7 +62,7 @@ nav::after{
   font:800 14px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:1.6px;
   transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
 }
-.btn-primary{background:#853b35;color:#fff;border:1px solid rgba(0,0,0,.08);box-shadow:none}
+.btn-primary{background:#aa4238;color:#fff;border:1px solid rgba(0,0,0,.08);box-shadow:none}
 .btn-primary:hover{transform:translateY(-1px);box-shadow:none}
 .btn-secondary{border:1px solid rgba(18,28,45,.18);color:var(--silver);background:rgba(255,255,255,.82)}
 .btn-secondary:hover{transform:translateY(-1px);background:#fff}
@@ -72,7 +72,7 @@ nav::after{
 }
 .hero-shell{
   border:1px solid var(--line);
-  background:#faf9f7;
+  background:#ffffff;
   border-radius:34px;
   overflow:hidden;
   box-shadow:none;
@@ -96,7 +96,7 @@ nav::after{
 .panel{
   border:1px solid var(--line);
   border-radius:28px;
-  background:#faf9f7;
+  background:#ffffff;
   box-shadow:none;
   padding:34px 32px;
 }
@@ -124,7 +124,7 @@ nav::after{
   border-radius:30px;
   padding:38px;
   color:#fff;
-  background:#222221;
+  background:#2c3034;
   border:1px solid rgba(255,255,255,.08);
   box-shadow:none;
 }
@@ -157,7 +157,7 @@ nav::after{
 footer{padding:30px 0 46px}
 .footer-shell{
   border:1px solid rgba(255,255,255,.08);
-  background:#222221;
+  background:#2c3034;
   box-shadow:none;
   color:rgba(238,243,247,.88);
   border-radius:28px;
@@ -183,7 +183,7 @@ footer{padding:30px 0 46px}
 .mini-card{
   border:1px solid var(--line);
   border-radius:24px;
-  background:#faf9f7;
+  background:#ffffff;
   padding:26px 24px;
   box-shadow:none;
 }
@@ -262,14 +262,14 @@ footer{padding:30px 0 46px}
   .content-grid,.service-list,.local-links,.footer-shell,.mini-grid{grid-template-columns:1fr}
   .section{padding:78px 0}
 }
-.nav-links .nav-estimate{background:#853b35;color:#fff !important;box-shadow:none}
-.nav-links .nav-estimate:hover{background:#70312d;color:#fff !important}
+.nav-links .nav-estimate{background:#aa4238;color:#fff !important;box-shadow:none}
+.nav-links .nav-estimate:hover{background:#92392f;color:#fff !important}
 
 .repair-guide {padding-top: calc(var(--nav-h) + 48px)}
 .repair-intro {display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:clamp(24px,5vw,72px)}
 .repair-intro h1 {font:700 clamp(52px,6vw,88px)/.98 'Bebas Neue',sans-serif; margin-bottom:18px}
 .repair-guide p {font-size:18px; line-height:1.65; color:#494846}
-.repair-intro img {display:block; width:100%; max-height:560px; object-fit:contain; background:#e9e7e2; border-radius:16px}
+.repair-intro img {display:block; width:100%; max-height:560px; object-fit:contain; background:#f0f2f4; border-radius:16px}
 .repair-intro figcaption {margin-top:8px; font-size:14px; color:#53524f}
 .repair-details {max-width:760px; margin:52px auto}
 .repair-details section {border-top:1px solid #ccc9c3; padding:25px 0}
