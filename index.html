@@ -884,7 +884,7 @@ footer{padding:30px 0 46px}
 .rental-partner{padding:26px 0 0}
 .rental-partner-card{
   display:grid;
-  grid-template-columns:180px minmax(0,1fr) auto;
+  grid-template-columns:minmax(0,1fr) auto;
   gap:32px;
   align-items:center;
   padding:32px 36px;
@@ -894,15 +894,6 @@ footer{padding:30px 0 46px}
   box-shadow:none;
   scroll-margin-top:110px;
 }
-.rental-partner-brand{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  align-self:stretch;
-  padding-right:28px;
-  border-right:1px solid var(--line);
-}
-.rental-partner-brand img{width:152px;height:auto}
 .rental-partner-copy h2{
   margin:0 0 8px;
   color:var(--text);
@@ -929,14 +920,10 @@ footer{padding:30px 0 46px}
 .rental-partner-link:hover{background:#fff;border-color:var(--red)}
 .rental-partner-link:focus-visible{outline:3px solid var(--red);outline-offset:4px}
 @media(max-width:1024px){
-  .rental-partner-card{grid-template-columns:140px minmax(0,1fr);gap:24px;padding:28px}
-  .rental-partner-brand{grid-row:span 2;padding-right:24px}
-  .rental-partner-link{grid-column:2;justify-self:start}
+  .rental-partner-card{gap:24px;padding:28px}
 }
 @media(max-width:600px){
   .rental-partner-card{grid-template-columns:1fr;gap:22px;padding:28px 24px;border-radius:16px}
-  .rental-partner-brand{grid-row:auto;justify-content:flex-start;border-right:0;padding:0}
-  .rental-partner-brand img{width:136px}
   .rental-partner-copy h2{font-size:26px;line-height:1.2}
   .rental-partner-link{grid-column:1;justify-self:stretch}
 }
@@ -1269,9 +1256,6 @@ footer{padding:30px 0 46px}
 <section class="rental-partner">
   <div class="container">
     <aside class="rental-partner-card" id="rental-help" aria-labelledby="rental-partner-heading">
-      <div class="rental-partner-brand">
-        <img src="assets/images/branding/rentmect-logo.png" alt="RentMeCT" width="512" height="180" loading="lazy">
-      </div>
       <div class="rental-partner-copy">
         <h2 id="rental-partner-heading">Rental cars during repairs</h2>
         <p>Explore local rental options with RentMeCT while Car Craft handles your repairs.</p>
