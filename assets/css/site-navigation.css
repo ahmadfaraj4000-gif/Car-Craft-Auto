@@ -18,7 +18,11 @@
 .site-menu-scroll {flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;padding:0 max(16px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(16px,env(safe-area-inset-left))}
 .site-menu-links {flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;padding:14px 0}
 .site-menu-links a {display:flex;align-items:center;justify-content:center;min-height:44px;padding:3px 10px;color:inherit;text-decoration:none;text-align:center;font:700 clamp(20px,5.8vw,30px)/1.24 'Barlow',system-ui,sans-serif}
-@media (hover:hover) {.site-menu-links a:hover {text-decoration:underline;text-underline-offset:.18em}}
+@media (hover:hover) {
+  .site-menu-links a:not(.site-menu-estimate):hover {
+    text-decoration:underline; text-underline-offset:.32em; text-decoration-thickness:1px;
+  }
+}
 #site-menu .site-social {color:inherit;background:transparent;flex:none;padding:8px 0}
 .site-bar :focus-visible,#site-menu :focus-visible {outline:3px solid #54758a;outline-offset:-2px}
 html.site-menu-active {overflow:hidden}
@@ -51,7 +55,7 @@ nav.site-desktop-nav {background:#101010; color:#fff; border-bottom:1px solid #2
   content:""; position:absolute; right:24px; width:9px; height:9px;
   border:solid currentColor; border-width:2px 2px 0 0; transform:rotate(45deg);
 }
-#site-menu .site-menu-estimate:hover {background:var(--red-hover,#911108)}
+#site-menu .site-menu-estimate:is(:hover,:active) {background:var(--red-hover,#911108); text-decoration:none}
 @media (min-width:901px) and (max-width:1100px) {
   .site-desktop-nav .nav-logo img {height:48px}
   .site-desktop-nav .nav-links {gap:2px}
