@@ -80,7 +80,7 @@ h1, h2 {letter-spacing:.025em; font-family:'Barlow Condensed','Arial Narrow',san
 .nav-links a:not(.btn) {font-size:15px}
 .btn, .nav-links a.nav-estimate, .address-btn, .link-btn, .rental-partner-link {font-weight:600}
 .hero:has(.hero-grid) {background:#fff}
-#work, #self-pay-repairs {background:#f5f5f6}
+#work, #self-pay-repairs, #estimate.damage-ai-section {background:#e2e2e0}
 .hero-grid, .case-card, .cash-repair-panel {background:white}
 .hero-title, .section-title, .damage-ai-header h2 {letter-spacing:.025em; line-height:1.08}
 .section-title {font-size:clamp(36px,4.4vw,66px)}
@@ -150,3 +150,13 @@ footer.shop-footer {margin:0; padding:52px 0 26px; background:#f7f6f5; color:#20
 }
 .faq-item[open] > .faq-q::after {transform:rotate(135deg)}
 .faq-q:focus-visible {outline:2px solid currentColor; outline-offset:-2px}
+
+/* Homepage neutrals follow the contrast between the navigation, hero and estimator. */
+.hero[aria-labelledby="hero-heading"],
+.hero[aria-labelledby="hero-heading"] .hero-grid {background:#080808;color:#fff}
+.hero[aria-labelledby="hero-heading"] .hero-shell {background:transparent;border:0}
+.hero[aria-labelledby="hero-heading"] .hero-title,
+.hero[aria-labelledby="hero-heading"] .subline {color:#fff}
+.hero[aria-labelledby="hero-heading"] .hero-copy p,
+.hero[aria-labelledby="hero-heading"] .hero-hours {color:#f0f0ee}
+.hero[aria-labelledby="hero-heading"] .accent {color:#df8075}
