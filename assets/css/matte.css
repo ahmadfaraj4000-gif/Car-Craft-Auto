@@ -98,6 +98,7 @@ h1, h2 {letter-spacing:.025em; font-family:'Barlow Condensed','Arial Narrow',san
   .damage-ai-shell {padding-top:60px}
 }
 @media(max-width:860px) {
+  .hero:has(.hero-grid) {background:#fff}
   .hero-grid .hero-title {font-size:clamp(45px,11vw,64px)}
   .hero-grid .hero-topline {white-space:normal}
 }
