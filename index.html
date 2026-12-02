@@ -275,25 +275,16 @@ nav{
 
 .services{background:var(--site-bg)}
 .services-top{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:38px}
-.shop-services {border-top:1px solid #c3c3c3}
-.shop-services details {border-bottom:1px solid #c3c3c3}
-.shop-services summary {
-  display:flex; align-items:center; justify-content:space-between; gap:16px;
-  min-height:52px; padding:16px 2px; color:#000; cursor:pointer;
-  list-style:none; text-decoration:none;
-  font:700 clamp(17px,2vw,23px)/1.35 'Barlow',sans-serif;
-}
-.shop-services summary::-webkit-details-marker {display:none}
-.shop-services summary::after {
-  content:''; flex:none; width:8px; height:8px; margin:0 6px;
-  border:solid currentColor; border-width:2px 2px 0 0; transform:rotate(45deg);
-}
-.shop-services details[open] > summary::after {transform:rotate(135deg)}
-.shop-services summary:focus-visible {outline:2px solid #000; outline-offset:-2px}
-.shop-services p {max-width:64ch; padding:0 2px 18px; color:#202020; font-size:16px; line-height:1.55}
-.shop-services p a {display:inline-flex; align-items:center; min-height:44px; color:var(--red); font-weight:700}
-.services .container {max-width:1000px}
-.services .section-title {margin-bottom:24px}
+.shop-services {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(32px,5vw,76px)}
+.shop-services h3 {font:700 28px/1.15 'Barlow Condensed',sans-serif; margin-bottom:12px}
+.shop-services dl {margin:0}
+.shop-services dl > div {border-top:1px solid #d5d5d8; padding:14px 0}
+.shop-services dt {font:600 18px/1.35 Barlow,sans-serif; margin-bottom:4px}
+.shop-services dd {margin:0; font-size:16px; line-height:1.5; color:#292929}
+.shop-services dd a {display:inline-flex; align-items:center; min-height:44px; color:var(--red); font-weight:600; text-underline-offset:3px}
+.services .container {max-width:1160px}
+.services .section-title {margin-bottom:28px}
+@media(max-width:720px) {.shop-services {grid-template-columns:1fr; gap:24px}}
 .showcase-head{display:flex;justify-content:space-between;gap:28px;align-items:end;flex-wrap:wrap;margin-bottom:38px}
 .case-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .case-card{
@@ -350,10 +341,7 @@ nav{
 .faq-list{border-top:1px solid var(--line)}
 .faq-item{border-bottom:1px solid var(--line)}
 .faq-q{width:100%;background:none;border:none;color:#000;text-align:left;padding:22px 0;display:flex;justify-content:space-between;gap:16px;align-items:center;font:800 18px/1.4 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.8px;cursor:pointer}
-.faq-q span:last-child{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--red);font-size:20px;flex-shrink:0}
-.faq-a{max-height:0;overflow:hidden;color:var(--muted);font-size:15px;line-height:1.8;transition:max-height .28s ease,padding-bottom .28s ease}
-.faq-item.open .faq-a{max-height:220px;padding-bottom:20px}
-.faq-item.open .faq-q span:last-child{background:var(--red);border-color:var(--red);color:#000}
+.faq-a{padding-bottom:20px; color:var(--muted); font-size:16px; line-height:1.6}
 
 .contact-wrap{border:1px solid var(--line);border-radius:32px;background:#fff;overflow:hidden;box-shadow:none}
 .contact-grid{display:grid;grid-template-columns:.95fr 1.05fr}
@@ -1098,8 +1086,8 @@ footer{padding:30px 0 46px}
   .hero-visual {display:none}
 }
 </style>
-<link rel="stylesheet" href="assets/css/matte.css?v=20261201-footer-divider">
-<link rel="stylesheet" href="assets/css/site-navigation.css?v=20261201-menu-only">
+<link rel="stylesheet" href="assets/css/matte.css?v=20261201-services-faq">
+<link rel="stylesheet" href="assets/css/site-navigation.css?v=20261201-services-faq">
 <script defer src="assets/js/site-navigation.js?v=20261201-menu-only"></script>
 </head>
 <body>
@@ -1282,34 +1270,44 @@ footer{padding:30px 0 46px}
   <div class="container">
     <h2 class="section-title">Body Work &amp; Towing</h2>
     <div class="shop-services">
-      <details>
-        <summary>Collision &amp; Auto Body Repair</summary>
-        <p>We repair dents, creased panels, and collision damage. We check panel gaps and mounting points, then outline which parts can be repaired and which need replacement.</p>
-      </details>
-      <details>
-        <summary>Bumper Repair</summary>
-        <p>We refinish scraped bumper covers and inspect cracks, loose corners, and broken mounting tabs. If the cover needs replacement, we fit it and match the paint to the surrounding panels.</p>
-      </details>
-      <details>
-        <summary>Fender Repair</summary>
-        <p>We straighten dented fenders or replace damaged panels. We check the fit around the wheel arch, door, hood, and headlight before refinishing.</p>
-      </details>
-      <details>
-        <summary>Car Repainting</summary>
-        <p>We paint repaired panels, blend color into adjacent panels, and estimate full exterior repaints. We assess peeling clear coat, chips, and previous repairs to plan the surface preparation.</p>
-      </details>
-      <details>
-        <summary>24-Hour Towing</summary>
-        <p>For a breakdown or collision in West Hartford, call with your location and vehicle details to arrange a tow.<br><a href="tel:8609531966">Call 860-953-1966</a></p>
-      </details>
-      <details>
-        <summary>Insurance Claim Support</summary>
-        <p>We document visible damage, prepare a repair estimate, and help coordinate the repair with your insurer. Bring your claim number if you have already opened a claim.</p>
-      </details>
-      <details>
-        <summary>Used Car Sales</summary>
-        <p>Browse the vehicles currently for sale at Car Craft, with photos and details for each listing.<br><a href="inventory.html">View inventory</a></p>
-      </details>
+      <div>
+        <h3>Body repair &amp; paint</h3>
+        <dl>
+          <div>
+            <dt>Collision &amp; Auto Body Repair</dt>
+            <dd>Repair dents, creased panels, and collision damage. We check panel fit and explain which parts need repair or replacement.</dd>
+          </div>
+          <div>
+            <dt>Bumper Repair</dt>
+            <dd>Refinish scuffs, inspect cracked covers and mounting tabs, and paint-match replacement bumpers.</dd>
+          </div>
+          <div>
+            <dt>Fender Repair</dt>
+            <dd>Straighten or replace damaged fenders and align them with the hood, door, and wheel arch.</dd>
+          </div>
+          <div>
+            <dt>Car Repainting</dt>
+            <dd>Refinish a single panel, blend paint across neighboring panels, or get an estimate for a full exterior repaint.</dd>
+          </div>
+        </dl>
+      </div>
+      <div>
+        <h3>Towing, claims &amp; sales</h3>
+        <dl>
+          <div>
+            <dt>24-Hour Towing</dt>
+            <dd>Arrange a tow after a breakdown or collision in West Hartford.<br><a href="tel:8609531966">Call 860-953-1966</a></dd>
+          </div>
+          <div>
+            <dt>Insurance Claim Support</dt>
+            <dd>We document damage, prepare an estimate, and coordinate repairs with your insurer. Bring your claim number if you have one.</dd>
+          </div>
+          <div>
+            <dt>Used Car Sales</dt>
+            <dd>See photos and details of the vehicles currently for sale at Car Craft.<br><a href="inventory.html">View inventory</a></dd>
+          </div>
+        </dl>
+      </div>
     </div>
   </div>
 </section>
@@ -1520,39 +1518,39 @@ footer{padding:30px 0 46px}
         <h2 class="section-title">Common Questions</h2>
         <p class="section-sub">Answers about estimates, towing, insurance repairs, and out-of-pocket auto body work in West Hartford.</p>
       </div>
-      <div class="faq-list" role="list">
-        <div class="faq-item" role="listitem">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false"><span>Do you offer towing for all vehicle types?</span><span>+</span></button>
+      <div class="faq-list">
+        <details class="faq-item" name="repair-questions">
+          <summary class="faq-q">Do you offer towing for all vehicle types?</summary>
           <div class="faq-a">Yes — cars, trucks, SUVs, and more. Our fleet includes flat beds and traditional tow trucks to handle a wide range of towing needs throughout Hartford County.</div>
-        </div>
-        <div class="faq-item" role="listitem">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false"><span>How long does an auto body repair take?</span><span>+</span></button>
+        </details>
+        <details class="faq-item" name="repair-questions">
+          <summary class="faq-q">How long does an auto body repair take?</summary>
           <div class="faq-a">It depends on the damage. Minor dents and scratches can often be completed in 1–2 days. Larger collision repairs can take 1–2 weeks. We give you a timeline with your estimate.</div>
-        </div>
-        <div class="faq-item" role="listitem">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false"><span>Do you work with my insurance company?</span><span>+</span></button>
+        </details>
+        <details class="faq-item" name="repair-questions">
+          <summary class="faq-q">Do you work with my insurance company?</summary>
           <div class="faq-a">Yes. We work with all major insurance companies and help coordinate the claim process so customers are not left chasing paperwork on their own.</div>
-        </div>
-        <div class="faq-item" role="listitem">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false"><span>Can I repair my car without using insurance?</span><span>+</span></button>
+        </details>
+        <details class="faq-item" name="repair-questions">
+          <summary class="faq-q">Can I repair my car without using insurance?</summary>
           <div class="faq-a">Yes. Many customers choose out-of-pocket repairs for bumper damage, scratches, dents, paint touch-ups, and smaller collision repairs. We can give you a free estimate before you decide.</div>
-        </div>
-        <div class="faq-item" role="listitem">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false"><span>Why would I pay out of pocket instead of filing a claim?</span><span>+</span></button>
+        </details>
+        <details class="faq-item" name="repair-questions">
+          <summary class="faq-q">Why would I pay out of pocket instead of filing a claim?</summary>
           <div class="faq-a">For some minor repairs, paying directly may help avoid deductibles, claim delays, or possible premium increases. We can explain the repair options clearly so you can choose what makes sense.</div>
-        </div>
-        <div class="faq-item" role="listitem">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false"><span>Do I need an appointment for a free estimate?</span><span>+</span></button>
+        </details>
+        <details class="faq-item" name="repair-questions">
+          <summary class="faq-q">Do I need an appointment for a free estimate?</summary>
           <div class="faq-a">No appointment is required. You can come by during business hours or call ahead at 860-953-1966 and we can often provide a same-day written estimate.</div>
-        </div>
-        <div class="faq-item" role="listitem">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false"><span>Can I submit photos for an online estimate?</span><span>+</span></button>
+        </details>
+        <details class="faq-item" name="repair-questions">
+          <summary class="faq-q">Can I submit photos for an online estimate?</summary>
           <div class="faq-a">Yes. You can submit clear photos of your vehicle damage through our online estimate form. Multiple angles, close-ups, and wide shots help our team review the damage and contact you about repair options.</div>
-        </div>
-        <div class="faq-item" role="listitem">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false"><span>Do you have a rental partner?</span><span>+</span></button>
+        </details>
+        <details class="faq-item" name="repair-questions">
+          <summary class="faq-q">Do you have a rental partner?</summary>
           <div class="faq-a">Yes. Car Craft works with RentMect to help customers stay moving during repairs. If you reserve a rental, we can help coordinate having the rental vehicle brought to our shop when you drop off your vehicle for repairs.</div>
-        </div>
+        </details>
       </div>
     </div>
   </div>
@@ -1625,19 +1623,6 @@ footer{padding:30px 0 46px}
 </div>
 
 <script>
-function toggleFaq(btn){
-  const item = btn.closest('.faq-item');
-  const isOpen = item.classList.contains('open');
-  document.querySelectorAll('.faq-item.open').forEach(function(el){
-    el.classList.remove('open');
-    el.querySelector('.faq-q').setAttribute('aria-expanded','false');
-  });
-  if(!isOpen){
-    item.classList.add('open');
-    btn.setAttribute('aria-expanded','true');
-  }
-}
-
 function copyAddress(){
   const text = '8 South St, West Hartford, CT 06110';
   if (navigator.clipboard && window.isSecureContext) {
