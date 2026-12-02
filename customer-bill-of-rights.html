@@ -18,8 +18,6 @@
   --line-strong:rgba(18,28,45,.18);
   --text:#000;
   --muted:#292929;
-  --red:#aa4238;
-  --red-bright:#aa4238;
   --silver:#000;
   --shadow:0 22px 60px rgba(15,23,42,.10);
   --shadow-soft:0 12px 30px rgba(15,23,42,.08);
@@ -67,7 +65,7 @@ nav::after{
   font:800 14px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:1.6px;
   transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
 }
-.btn-primary{background:#aa4238;color:#fff;border:1px solid rgba(0,0,0,.08);box-shadow:none}
+.btn-primary{background:var(--red);color:#fff;border:1px solid rgba(0,0,0,.08);box-shadow:none}
 .btn-primary:hover{transform:translateY(-1px);box-shadow:none}
 .btn-secondary{border:1px solid rgba(18,28,45,.18);color:var(--silver);background:rgba(255,255,255,.82)}
 .btn-secondary:hover{transform:translateY(-1px);background:#fff}
@@ -112,9 +110,9 @@ nav::after{
 .effective-pill{
   display:inline-flex;align-items:center;
   min-height:42px;padding:0 16px;border-radius:999px;
-  background:rgba(170,66,56,.10);
-  border:1px solid rgba(170,66,56,.18);
-  color:#a81f16;
+  background:rgba(var(--red-rgb),.10);
+  border:1px solid rgba(var(--red-rgb),.18);
+  color:var(--red-hover);
   font:800 12px/1 'Barlow Condensed',sans-serif;
   letter-spacing:1.8px;text-transform:uppercase;
   white-space:nowrap;
@@ -195,12 +193,12 @@ footer{padding:30px 0 46px}
   .notice-card,.dark-cta{padding:28px 22px}
   .footer-shell{grid-template-columns:1fr}
 }
-.nav-links .nav-estimate{background:#aa4238;color:#fff !important;box-shadow:none}
-.nav-links .nav-estimate:hover{background:#92392f;color:#fff !important}
+.nav-links .nav-estimate{background:var(--red);color:#fff !important;box-shadow:none}
+.nav-links .nav-estimate:hover{background:var(--red-hover);color:#fff !important}
 </style>
-<link rel="stylesheet" href="assets/css/matte.css?v=20261201-services-faq">
-<link rel="stylesheet" href="assets/css/site-navigation.css?v=20261201-white-menu">
-<script defer src="assets/js/site-navigation.js?v=20261201-white-menu"></script>
+<link rel="stylesheet" href="assets/css/matte.css?v=20261202-brand">
+<link rel="stylesheet" href="assets/css/site-navigation.css?v=20261202-brand">
+<script defer src="assets/js/site-navigation.js?v=20261202-brand"></script>
 <link rel="stylesheet" href="assets/css/scroll-reveal.css">
 <script defer src="assets/js/scroll-reveal.js"></script>
 </head>
@@ -230,8 +228,8 @@ footer{padding:30px 0 46px}
     <a href="index.html#work">Our Work</a>
     <a href="customer-bill-of-rights.html">Bill of Rights</a>
     <a href="contact.html">Contact Us</a>
-    <a href="index.html#estimate">Free Estimate</a>
     <a href="tel:8609531966">Call 860-953-1966</a>
+    <a href="index.html#estimate">Free Estimate</a>
   </template>
 </nav>
 

@@ -21,8 +21,10 @@
   --bg: #fff;
   --panel-2: #fff;
   --panel-3: #fff;
-  --red: #aa4238;
-  --red-bright: #aa4238;
+  --red-rgb: 196, 16, 38;
+  --red: rgb(var(--red-rgb));
+  --red-bright: var(--red);
+  --red-hover: #a10d20;
   --shadow: none;
   --shadow-soft: none;
 }
@@ -38,7 +40,7 @@
   color: white;
 }
 .btn-primary:hover, .nav-links a.nav-estimate:hover, .link-primary:hover {
-  background: #92392f;
+  background: var(--red-hover);
   color: white;
 }
 .btn-secondary, .address-btn, .rental-partner-link {
@@ -106,7 +108,7 @@ h1, h2 {letter-spacing:.025em; font-family:'Barlow Condensed','Arial Narrow',san
 footer.shop-footer {margin:0; padding:52px 0 26px; background:#f7f6f5; color:#201d1c}
 .shop-footer-inner {width:min(100% - 40px,1180px); margin:auto}
 .shop-footer-grid {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:40px}
-.shop-footer .shop-footer-col h4 {margin:0 0 18px; color:#632e29; font:600 18px/1.3 Barlow,Arial,sans-serif; letter-spacing:.035em; text-transform:none}
+.shop-footer .shop-footer-col h4 {margin:0 0 18px; color:var(--red-hover); font:600 18px/1.3 Barlow,Arial,sans-serif; letter-spacing:.035em; text-transform:none}
 .shop-footer-col ul {list-style:none; padding:0; margin:0; display:grid; gap:10px}
 .shop-footer-col li, .shop-footer-col a, .shop-footer-col button {color:#282423; font:400 16px/1.45 Barlow,Arial,sans-serif; text-decoration:none; overflow-wrap:anywhere}
 .shop-footer-col button {border:0; background:none; padding:0; cursor:pointer; text-align:left}
@@ -118,7 +120,7 @@ footer.shop-footer {margin:0; padding:52px 0 26px; background:#f7f6f5; color:#20
 .shop-footer-meta p {margin:0; color:#332d2b; font:400 14px/1.5 Barlow,Arial,sans-serif}
 .shop-footer-meta .footer-bottom {text-align:left}
 .shop-footer-meta .footer-credit {text-align:center}
-.shop-footer-meta .footer-credit a {color:#71352f; font-weight:600; text-decoration:none}
+.shop-footer-meta .footer-credit a {color:var(--red-hover); font-weight:600; text-decoration:none}
 @media(max-width:760px) {
   footer.shop-footer {padding:24px 0}
   .shop-footer-inner {width:calc(100% - 36px)}
@@ -126,7 +128,7 @@ footer.shop-footer {margin:0; padding:52px 0 26px; background:#f7f6f5; color:#20
   .shop-footer-col {border-bottom:1px solid #c9c3c0}
   .shop-footer .shop-footer-col h4 {margin:0; font-size:17px}
   .shop-footer-ready h4 > span {display:none}
-  .shop-footer-ready .footer-toggle {display:flex; align-items:center; justify-content:space-between; width:100%; min-height:46px; color:#632e29; font:inherit}
+  .shop-footer-ready .footer-toggle {display:flex; align-items:center; justify-content:space-between; width:100%; min-height:46px; color:var(--red-hover); font:inherit}
   .footer-toggle::after {content:''; height:7px; width:7px; margin-right:3px; border:solid currentColor; border-width:0 2px 2px 0; transform:rotate(45deg)}
   .footer-toggle[aria-expanded="true"]::after {transform:rotate(225deg)}
   .shop-footer-ready .shop-footer-col:has(.footer-toggle[aria-expanded="false"]) ul {display:none}

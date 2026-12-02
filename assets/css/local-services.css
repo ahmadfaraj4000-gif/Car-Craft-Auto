@@ -5,8 +5,6 @@
   --line:rgba(18,28,45,.10);
   --text:#000;
   --muted:#292929;
-  --red:#aa4238;
-  --red-bright:#aa4238;
   --silver:#000;
   --shadow:0 22px 60px rgba(15,23,42,.10);
   --shadow-soft:0 12px 30px rgba(15,23,42,.08);
@@ -62,7 +60,7 @@ nav::after{
   font:800 14px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:1.6px;
   transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
 }
-.btn-primary{background:#aa4238;color:#fff;border:1px solid rgba(0,0,0,.08);box-shadow:none}
+.btn-primary{background:var(--red);color:#fff;border:1px solid rgba(0,0,0,.08);box-shadow:none}
 .btn-primary:hover{transform:translateY(-1px);box-shadow:none}
 .btn-secondary{border:1px solid rgba(18,28,45,.18);color:var(--silver);background:rgba(255,255,255,.82)}
 .btn-secondary:hover{transform:translateY(-1px);background:#fff}
@@ -251,8 +249,8 @@ footer{padding:30px 0 46px}
   .content-grid,.service-list,.local-links,.footer-shell,.mini-grid{grid-template-columns:1fr}
   .section{padding:78px 0}
 }
-.nav-links .nav-estimate{background:#aa4238;color:#fff !important;box-shadow:none}
-.nav-links .nav-estimate:hover{background:#92392f;color:#fff !important}
+.nav-links .nav-estimate{background:var(--red);color:#fff !important;box-shadow:none}
+.nav-links .nav-estimate:hover{background:var(--red-hover);color:#fff !important}
 
 .repair-guide {padding-top: calc(var(--nav-h) + 48px)}
 .repair-intro {display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:clamp(24px,5vw,72px)}
