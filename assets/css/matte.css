@@ -134,3 +134,8 @@ footer.shop-footer {margin:0; padding:52px 0 26px; background:#f7f6f5; color:#20
 }
 
 .shop-footer-col :is(li,a,button), .site-menu-links a {letter-spacing:.025em}
+
+@media(min-width:761px) {
+  .shop-footer-meta {grid-template-columns:minmax(0,1fr) auto; align-items:center}
+  .shop-footer-meta .footer-credit {text-align:right}
+}
