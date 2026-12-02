@@ -18,7 +18,14 @@
   </div>`;
   const logo = '<a class="site-home" href="index.html" aria-label="Car Craft home"><img src="assets/images/branding/carcraft-logo.png" alt=""></a>';
   header.innerHTML = `<div class="site-menu-row">${logo}<button class="site-menu-trigger" type="button" aria-label="Open menu" aria-expanded="false" aria-haspopup="dialog" aria-controls="site-menu"><span></span><span></span><span></span></button></div>`;
-  document.body.prepend(header);
+  const strip = document.createElement('div');
+  strip.className = 'social-strip';
+  strip.innerHTML = social;
+  if (desktopNav) {
+    strip.classList.add('has-desktop-nav');
+    if (getComputedStyle(desktopNav).position === 'fixed') desktopNav.classList.add('originally-fixed');
+  }
+  document.body.prepend(strip, header);
   desktopNav?.classList.add('site-desktop-nav');
 
   const dialog = document.createElement('dialog');
@@ -50,7 +57,9 @@
     trigger.setAttribute('aria-expanded', 'false');
     trigger.focus({preventScroll: true});
   }
-  trigger.addEventListener('click', () => {
+  trigger.addEventListener('click', event => {
+    dialog.classList.toggle('pointer-open', event.detail > 0);
+    dialog.style.setProperty('--menu-top', header.querySelector('.site-menu-row').getBoundingClientRect().top + 'px');
     scrollY = window.scrollY;
     document.body.style.setProperty('--site-scroll-offset', -scrollY + 'px');
     document.documentElement.classList.add('site-menu-active');
@@ -65,6 +74,7 @@
     if (event.target.closest('a')) dismiss();
   });
   dialog.addEventListener('keydown', event => {
+    dialog.classList.remove('pointer-open');
     if (event.key !== 'Tab') return;
     const controls = Array.from(dialog.querySelectorAll('a,button'));
     const current = controls.indexOf(document.activeElement);

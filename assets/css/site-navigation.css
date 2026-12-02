@@ -12,15 +12,15 @@
 .site-menu-close::before,.site-menu-close::after {content:'';position:absolute;transform:rotate(45deg)}
 .site-menu-close::after {transform:rotate(-45deg)}
 .site-menu-row {display:flex;align-items:center;justify-content:space-between;flex:none;height:64px;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));box-sizing:border-box}
-#site-menu {position:fixed;inset:0;margin:0;border:0;padding:env(safe-area-inset-top) 0 0;width:100%;height:100vh;height:100dvh;max-width:none;max-height:none;background:#000;color:white;overflow:hidden}
+#site-menu {position:fixed;inset:0;margin:0;border:0;padding:max(env(safe-area-inset-top),var(--menu-top,0px)) 0 0;width:100%;height:100vh;height:100dvh;max-width:none;max-height:none;background:#fff;color:#171717;overflow:hidden}
 #site-menu[open] {display:flex;flex-direction:column}
-#site-menu::backdrop {background:#000}
+#site-menu::backdrop {background:#fff}
 .site-menu-scroll {flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;padding:0 max(16px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(16px,env(safe-area-inset-left))}
 .site-menu-links {flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;padding:14px 0}
-.site-menu-links a {display:flex;align-items:center;justify-content:center;min-height:44px;padding:3px 10px;color:white;text-decoration:none;text-align:center;font:700 clamp(20px,5.8vw,30px)/1.24 'Barlow',system-ui,sans-serif}
+.site-menu-links a {display:flex;align-items:center;justify-content:center;min-height:44px;padding:3px 10px;color:inherit;text-decoration:none;text-align:center;font:700 clamp(20px,5.8vw,30px)/1.24 'Barlow',system-ui,sans-serif}
 @media (hover:hover) {.site-menu-links a:hover {text-decoration:underline;text-underline-offset:.18em}}
-#site-menu .site-social {background:transparent;flex:none;padding:8px 0}
-.site-bar :focus-visible,#site-menu :focus-visible {outline:2px solid white;outline-offset:-2px}
+#site-menu .site-social {color:inherit;background:transparent;flex:none;padding:8px 0}
+.site-bar :focus-visible,#site-menu :focus-visible {outline:2px solid currentColor;outline-offset:-2px}
 html.site-menu-active {overflow:hidden}
 .site-menu-active body {position:fixed;top:var(--site-scroll-offset);width:100%;overflow:hidden}
 @media (max-width:900px), (max-height:540px) and (pointer:coarse) {
@@ -40,3 +40,14 @@ nav.site-desktop-nav {background:#fff; color:#171717; border-bottom:1px solid #e
 nav.site-desktop-nav::after {content:none}
 .site-desktop-nav .nav-links a:not(.nav-estimate), .site-desktop-nav .nav-phone, .site-desktop-nav .nav-hours {color:#171717}
 .site-desktop-nav .nav-links a:not(.nav-estimate):is(:hover,.active) {background:#f3f3f4; color:#111}
+
+.social-strip {display:none; width:100%; flex:none; background:#000; color:white}
+.social-strip.has-desktop-nav {display:block}
+.social-strip .site-social {max-width:1360px; margin:auto; padding-inline:28px; justify-content:flex-end}
+.site-desktop-nav.originally-fixed {position:sticky; top:0; margin-bottom:calc(0px - var(--nav-h))}
+#site-menu .site-menu-close {appearance:none; color:#171717; background:transparent; -webkit-tap-highlight-color:transparent}
+#site-menu.pointer-open .site-menu-close:focus {outline:none}
+@media (max-width:900px), (max-height:540px) and (pointer:coarse) {
+  .social-strip {display:block}
+  .social-strip .site-social {justify-content:center}
+}
