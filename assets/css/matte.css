@@ -131,7 +131,7 @@ footer.shop-footer {margin:0; padding:52px 0 26px; background:#f7f6f5; color:#20
   .shop-footer-ready .shop-footer-col:has(.footer-toggle[aria-expanded="false"]) ul {display:none}
   .shop-footer-col ul {gap:0; padding-bottom:10px}
   .shop-footer-col li a,.shop-footer-col li button {display:inline-flex; align-items:center; min-height:44px}
-  .shop-footer-meta {margin-top:14px; padding-top:14px}
+  .shop-footer-meta {margin-top:14px; border-top:0; padding-top:14px}
 }
 
 .shop-footer-col :is(li,a,button), .site-menu-links a {letter-spacing:.025em}
