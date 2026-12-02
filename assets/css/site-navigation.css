@@ -42,7 +42,15 @@ nav.site-desktop-nav {background:#101010; color:#fff; border-bottom:1px solid #2
 .site-desktop-nav .nav-inner .nav-links {margin-inline:auto}
 .site-desktop-nav .site-social {background:transparent}
 .site-desktop-nav .site-social a {min-width:32px}
-#site-menu .site-menu-estimate {margin-top:6px; padding-inline:24px; border-radius:999px; background:var(--red,#ae140a); color:#fff}
+#site-menu .site-menu-estimate {
+  position:relative; box-sizing:border-box; width:min(100%,320px); min-height:56px;
+  margin-top:14px; padding:12px 44px; border-radius:999px;
+  background:var(--red,#ae140a); color:#fff; font-size:22px; font-weight:700;
+}
+#site-menu .site-menu-estimate::after {
+  content:""; position:absolute; right:24px; width:9px; height:9px;
+  border:solid currentColor; border-width:2px 2px 0 0; transform:rotate(45deg);
+}
 #site-menu .site-menu-estimate:hover {background:var(--red-hover,#911108)}
 @media (min-width:901px) and (max-width:1100px) {
   .site-desktop-nav .nav-logo img {height:48px}
