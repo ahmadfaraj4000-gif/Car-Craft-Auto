@@ -1,4 +1,13 @@
 (() => {
+  const footer = document.querySelector('.shop-footer');
+  if (footer) {
+    footer.addEventListener('click', event => {
+      const toggle = event.target.closest('.footer-toggle');
+      if (toggle) toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+    });
+    footer.classList.add('shop-footer-ready');
+  }
+
   const desktopNav = document.querySelector('body > nav');
   const mobile = matchMedia('(max-width: 900px), (max-height: 540px) and (pointer: coarse)');
   const header = document.createElement('header');

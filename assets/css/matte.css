@@ -1,3 +1,21 @@
+@font-face {
+  font-family: Barlow;
+  src: url(../fonts/barlow-400.woff2) format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: Barlow;
+  src: url(../fonts/barlow-600.woff2) format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url(../fonts/barlow-condensed-700.woff2) format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
   --site-bg: #fff;
   --bg: #fff;
@@ -40,12 +58,9 @@
   --section-border: #888;
   --row-border: #aaa;
 }
-body > section + .section,
-.hero + .damage-ai-section,
 .repair-details section {
   border-top: 1px solid var(--section-border);
 }
-.damage-ai-section {border-bottom-color: var(--section-border)}
 .rental-partner {padding-bottom: 26px}
 .hero-shell, .damage-ai-card, .rental-partner-card, .case-card,
 .story-panel, .metrics-panel, .owner-wrap, .review-card, .review-banner,
@@ -55,4 +70,66 @@ body > section + .section,
 }
 .shop-services, .shop-services details, .faq-list, .faq-item {
   border-color: var(--row-border);
+}
+
+body {font-family:Barlow,Arial,sans-serif}
+h1, h2 {font-family:'Barlow Condensed','Arial Narrow',sans-serif; font-weight:700}
+.nav-links a:not(.btn), .nav-links a.nav-estimate, .nav-hours {
+  font-family:Barlow,Arial,sans-serif; font-weight:600; letter-spacing:0; text-transform:none
+}
+.nav-links a:not(.btn) {font-size:15px}
+.btn, .nav-links a.nav-estimate, .address-btn, .link-btn, .rental-partner-link {font-weight:600}
+.site-bar > .site-social {background:#92392f}
+.hero:has(.hero-grid), #work, #self-pay-repairs {background:#f8f6f5}
+.hero-grid, .case-card, .cash-repair-panel {background:white}
+.hero-title, .section-title, .damage-ai-header h2 {letter-spacing:-.025em; line-height:1.02}
+.section-title {font-size:clamp(36px,4.4vw,66px)}
+.hero-grid .hero-title {text-transform:none; letter-spacing:-.035em}
+.hero-grid .subline {font-size:.72em; letter-spacing:-.02em; margin-top:2px; text-transform:none}
+.hero-detail {display:none}
+@media(min-width:861px) {
+  .hero-grid {grid-template-columns:1fr 1fr}
+  .hero-grid .hero-copy {align-self:center; padding:clamp(32px,3.5vw,60px)}
+  .hero-grid .hero-title {font-size:clamp(54px,5.4vw,86px); margin-bottom:20px}
+  .hero-grid .hero-copy p {max-width:44ch; font-size:clamp(17px,1.25vw,21px); line-height:1.55; margin-bottom:26px}
+  .hero-grid .hero-visual {min-height:clamp(410px,31vw,510px)}
+  .hero-detail {display:inline}
+  .hero-grid .btn {font-size:17px; min-height:50px}
+  .hero-grid .hero-hours {margin-top:22px; font-size:15px}
+  .damage-ai-shell {padding-top:60px}
+}
+@media(max-width:860px) {
+  .hero-grid .hero-title {font-size:clamp(45px,11vw,64px)}
+  .hero-grid .hero-topline {white-space:normal}
+}
+footer.shop-footer {margin:0; padding:52px 0 26px; background:#f7f6f5; color:#201d1c}
+.shop-footer-inner {width:min(100% - 40px,1180px); margin:auto}
+.shop-footer-grid {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:40px}
+.shop-footer .shop-footer-col h4 {margin:0 0 18px; color:#632e29; font:600 18px/1.3 Barlow,Arial,sans-serif; letter-spacing:0; text-transform:none}
+.shop-footer-col ul {list-style:none; padding:0; margin:0; display:grid; gap:10px}
+.shop-footer-col li, .shop-footer-col a, .shop-footer-col button {color:#282423; font:400 16px/1.45 Barlow,Arial,sans-serif; text-decoration:none; overflow-wrap:anywhere}
+.shop-footer-col button {border:0; background:none; padding:0; cursor:pointer; text-align:left}
+.shop-footer-col a:hover,.shop-footer-col li button:hover {text-decoration:underline}
+.footer-toggle {display:none}
+.shop-footer-meta {display:grid; gap:14px; margin-top:38px; border-top:1px solid #c9c3c0; padding-top:20px}
+.footer-signature {display:flex; align-items:center; gap:18px}
+.footer-signature img {display:block; width:88px; height:50px; object-fit:contain}
+.shop-footer-meta p {margin:0; color:#332d2b; font:400 14px/1.5 Barlow,Arial,sans-serif}
+.shop-footer-meta .footer-bottom {text-align:left}
+.shop-footer-meta .footer-credit {text-align:center}
+.shop-footer-meta .footer-credit a {color:#71352f; font-weight:600; text-decoration:none}
+@media(max-width:760px) {
+  footer.shop-footer {padding:24px 0}
+  .shop-footer-inner {width:calc(100% - 36px)}
+  .shop-footer-grid {display:block}
+  .shop-footer-col {border-bottom:1px solid #c9c3c0}
+  .shop-footer .shop-footer-col h4 {margin:0; font-size:17px}
+  .shop-footer-ready h4 > span {display:none}
+  .shop-footer-ready .footer-toggle {display:flex; align-items:center; justify-content:space-between; width:100%; min-height:46px; color:#632e29; font:inherit}
+  .footer-toggle::after {content:''; height:7px; width:7px; margin-right:3px; border:solid currentColor; border-width:0 2px 2px 0; transform:rotate(45deg)}
+  .footer-toggle[aria-expanded="true"]::after {transform:rotate(225deg)}
+  .shop-footer-ready .shop-footer-col:has(.footer-toggle[aria-expanded="false"]) ul {display:none}
+  .shop-footer-col ul {gap:0; padding-bottom:10px}
+  .shop-footer-col li a,.shop-footer-col li button {display:inline-flex; align-items:center; min-height:44px}
+  .shop-footer-meta {margin-top:14px; padding-top:14px}
 }

@@ -24,7 +24,7 @@ a{color:inherit}
 .container{max-width:1180px;margin:0 auto;padding:0 28px}
 .section{padding:100px 0}
 .section-title{
-  font-family:'Bebas Neue',sans-serif;
+  font-family:'Barlow Condensed',sans-serif;
   font-size:clamp(44px,6vw,86px);
   line-height:.94;letter-spacing:1px;
   margin-bottom:18px;
@@ -85,7 +85,7 @@ nav::after{
 }
 .hero-copy{position:relative;z-index:2;padding:80px 64px 70px;max-width:850px}
 .hero-title{
-  font-family:'Bebas Neue',sans-serif;
+  font-family:'Barlow Condensed',sans-serif;
   font-size:clamp(64px,10vw,124px);
   line-height:.94;letter-spacing:1.5px;margin-bottom:22px;
 }
@@ -101,7 +101,7 @@ nav::after{
   padding:34px 32px;
 }
 .panel h2,.panel h3{
-  font-family:'Bebas Neue',sans-serif;
+  font-family:'Barlow Condensed',sans-serif;
   letter-spacing:.8px;
   line-height:.96;
 }
@@ -129,7 +129,7 @@ nav::after{
   box-shadow:none;
 }
 .dark-cta h2{
-  font-family:'Bebas Neue',sans-serif;
+  font-family:'Barlow Condensed',sans-serif;
   font-size:56px;
   line-height:.95;
   letter-spacing:1px;
@@ -267,7 +267,7 @@ footer{padding:30px 0 46px}
 
 .repair-guide {padding-top: calc(var(--nav-h) + 48px)}
 .repair-intro {display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:clamp(24px,5vw,72px)}
-.repair-intro h1 {font:700 clamp(52px,6vw,88px)/.98 'Bebas Neue',sans-serif; margin-bottom:18px}
+.repair-intro h1 {font:700 clamp(52px,6vw,88px)/.98 'Barlow Condensed',sans-serif; margin-bottom:18px}
 .repair-guide p {font-size:18px; line-height:1.65; color:#292929}
 .repair-intro img {display:block; width:100%; max-height:560px; object-fit:contain; background:#fff; border-radius:16px}
 .repair-intro figcaption {margin-top:8px; font-size:14px; color:#292929}
