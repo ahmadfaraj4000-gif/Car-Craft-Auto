@@ -433,14 +433,13 @@ select.form-input option{background:#fff;color:#000}
   margin-bottom:24px;
 }
 .owner-quote{
-  background:#fff;
-  border-radius: 24px;
-  padding: 32px;
-  color: #292929;
-  line-height: 1.8;
-  font-size: 18px;
-  border-left: 4px solid #e03131;
-  box-shadow:none;
+  margin:0 0 1em;
+  max-width:48ch;
+  color:#202020;
+  font-size:clamp(1.125rem, 2vw, 1.375rem);
+  font-weight:500;
+  line-height:1.5;
+  text-wrap:pretty;
 }
 .owner-copy p{
   color:var(--muted);
@@ -1433,7 +1432,7 @@ footer{padding:30px 0 46px}
           <h2 class="section-title">Meet the Owner</h2>
           <div class="owner-name">JOHN</div>
           <div class="owner-role">Owner · Car Craft Auto Body & Towing</div>
-          <div class="owner-quote">“People remember how you treat them after an accident. We try to make a stressful situation feel straightforward, honest, and handled the right way.”</div>
+          <blockquote class="owner-quote">“People remember how you treat them after an accident. We try to make a stressful situation feel straightforward, honest, and handled the right way.”</blockquote>
           <p>Car Craft is not a call-center shop and not a franchise operation. Customers work with a local owner who takes pride in the work, communicates directly, and stands behind the final result.</p>
           <div class="owner-points">
             <div class="owner-point">
