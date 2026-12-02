@@ -79,7 +79,8 @@ h1, h2 {font-family:'Barlow Condensed','Arial Narrow',sans-serif; font-weight:70
 }
 .nav-links a:not(.btn) {font-size:15px}
 .btn, .nav-links a.nav-estimate, .address-btn, .link-btn, .rental-partner-link {font-weight:600}
-.site-bar > .site-social {background:#92392f}
+.site-bar > .site-social {background:#f0f0ef; color:#171717}
+.site-bar > .site-social a:focus-visible {outline-color:currentColor}
 .hero:has(.hero-grid), #work, #self-pay-repairs {background:#f8f6f5}
 .hero-grid, .case-card, .cash-repair-panel {background:white}
 .hero-title, .section-title, .damage-ai-header h2 {letter-spacing:-.025em; line-height:1.02}
