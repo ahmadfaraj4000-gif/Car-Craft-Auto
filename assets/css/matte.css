@@ -21,10 +21,10 @@
   --bg: #fff;
   --panel-2: #fff;
   --panel-3: #fff;
-  --red-rgb: 196, 16, 38;
+  --red-rgb: 174, 20, 10;
   --red: rgb(var(--red-rgb));
   --red-bright: var(--red);
-  --red-hover: #a10d20;
+  --red-hover: #911108;
   --shadow: none;
   --shadow-soft: none;
 }

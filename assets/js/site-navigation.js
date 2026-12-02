@@ -17,15 +17,12 @@
     <a href="https://www.facebook.com/people/Car-Craft-Auto-Body-LLC/100068978959029/" aria-label="Car Craft on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.8 1.8-1.8h1.9V2.4a21 21 0 0 0-2.7-.2c-2.8 0-4.7 1.7-4.7 4.8v2.5H7.2V13h3.1v9z"/></svg></a>
   </div>`;
   const logo = '<a class="site-home" href="index.html" aria-label="Car Craft home"><img src="assets/images/branding/carcraft-logo.png" alt=""></a>';
-  header.innerHTML = `<div class="site-menu-row">${logo}<button class="site-menu-trigger" type="button" aria-label="Open menu" aria-expanded="false" aria-haspopup="dialog" aria-controls="site-menu"><span></span><span></span><span></span></button></div>`;
+  header.innerHTML = `<div class="site-menu-row">${logo}${social}<button class="site-menu-trigger" type="button" aria-label="Open menu" aria-expanded="false" aria-haspopup="dialog" aria-controls="site-menu"><span></span><span></span><span></span></button></div>`;
   if (desktopNav) {
     desktopNav.querySelector('.container').insertAdjacentHTML('beforeend', social);
     if (getComputedStyle(desktopNav).position === 'fixed') desktopNav.classList.add('originally-fixed');
   }
-  const strip = document.createElement('div');
-  strip.className = 'social-strip';
-  strip.innerHTML = social;
-  document.body.prepend(strip, header);
+  document.body.prepend(header);
   desktopNav?.classList.add('site-desktop-nav');
 
   const dialog = document.createElement('dialog');
