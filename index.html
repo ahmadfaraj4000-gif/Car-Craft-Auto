@@ -69,20 +69,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;800&family=Barlow+Condensed:wght@500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f3f4f6;
-  --site-bg:#f4f5f6;
-  --bg-soft:#e9edf1;
-  --panel:#ffffff;
-  --panel-2:#f4f6f8;
-  --panel-3:#edf1f4;
+  --bg:#fff;
+  --site-bg:#fff;
+  --bg-soft:#fff;
+  --panel:#fff;
+  --panel-2:#fff;
+  --panel-3:#fff;
   --line:rgba(18,28,45,.10);
   --line-strong:rgba(18,28,45,.18);
-  --text:#16202b;
-  --muted:#5f6975;
-  --muted-2:#7b8793;
+  --text:#000;
+  --muted:#292929;
+  --muted-2:#292929;
   --red:#aa4238;
   --red-bright:#aa4238;
-  --silver:#3f4c59;
+  --silver:#000;
   --shadow:0 22px 60px rgba(15,23,42,.10);
   --shadow-soft:0 12px 30px rgba(15,23,42,.08);
   --radius:24px;
@@ -243,7 +243,7 @@ nav{
   background:#92392f;
 }
 .btn-secondary{border:1px solid var(--line-strong);color:var(--silver);background:rgba(255,255,255,.82)}
-.btn-secondary:hover{border-color:rgba(255,255,255,.24);color:#18212b;background:rgba(255,255,255,.06)}
+.btn-secondary:hover{border-color:rgba(255,255,255,.24);color:#000;background:rgba(255,255,255,.06)}
 .hero-visual{
   position:relative;min-width:0;min-height:620px;overflow:hidden;background:#dfe5ea;
 }
@@ -251,116 +251,48 @@ nav{
 .hero-visual::after{content:"";position:absolute;inset:0;background:transparent}
 .hero-card{
   position:absolute;z-index:3;right:28px;bottom:28px;left:28px;
-  background:#ffffff;
+  background:#fff;
   border:1px solid rgba(255,255,255,.12);
   border-radius:24px;padding:20px 22px;box-shadow:none}
 .hero-card-top{display:flex;justify-content:space-between;gap:16px;align-items:end;margin-bottom:16px}
 .hero-card-label{font:700 11px/1 'Barlow Condensed',sans-serif;color:var(--red);letter-spacing:2.4px;text-transform:uppercase;margin-bottom:8px}
 .hero-card-title{font-family:'Bebas Neue',sans-serif;font-size:30px;line-height:.95;letter-spacing:1px}
-.hero-badge{padding:8px 12px;border-radius:999px;background:rgba(170,66,56,.14);border:1px solid rgba(170,66,56,.36);font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:#18212b;white-space:nowrap}
+.hero-badge{padding:8px 12px;border-radius:999px;background:rgba(170,66,56,.14);border:1px solid rgba(170,66,56,.36);font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:#000;white-space:nowrap}
 .hero-proof{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .hero-proof-item{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.08);height:150px}
 .hero-proof-item img{width:100%;height:100%;object-fit:cover}
 .hero-proof-item::after{content:"";position:absolute;inset:0;background:rgba(16,21,25,.50)}
 .hero-proof-label{position:absolute;left:12px;bottom:12px;z-index:2;padding:6px 10px;border-radius:999px;font:800 10px/1 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase}
-.hero-proof-label.before{background:rgba(0,0,0,.72);color: rgba(255,255,255,.96);border:1px solid rgba(255,255,255,.12)}
-.hero-proof-label.after{background:rgba(170,66,56,.92);color:#18212b}
+.hero-proof-label.before{background:rgba(0,0,0,.72);color: #fff;border:1px solid rgba(255,255,255,.12)}
+.hero-proof-label.after{background:var(--red);color:#fff}
 .hero-logo-mark{position:absolute;right:22px;top:22px;z-index:3;width:180px;opacity:.88;filter:none}
 
 .trust-bar{padding:26px 0 0}
 .trust-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
 .trust-item{
   border:1px solid var(--line);border-radius:20px;padding:16px 18px;
-  background:#ffffff;
+  background:#fff;
   color:var(--silver);font:700 12px/1.5 'Barlow Condensed',sans-serif;letter-spacing:1.7px;text-transform:uppercase;
 }
-.trust-item strong{display:block;color:#18212b;font-size:14px;letter-spacing:1.1px;margin-bottom:4px}
+.trust-item strong{display:block;color:#000;font-size:14px;letter-spacing:1.1px;margin-bottom:4px}
 
 .services{background:var(--site-bg)}
 .services-top{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:38px}
-.services-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:16px}
-.service-card{
-  position:relative;
-  border:1px solid var(--line);
-  border-radius:28px;
-  overflow:hidden;
-  background:#ffffff;
-  min-height:320px;
-  box-shadow:none;
+.shop-services {list-style:none; border-top:1px solid #c3c3c3}
+.shop-services li {border-bottom:1px solid #c3c3c3}
+.shop-services a {
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  padding:16px 2px; color:#000; text-decoration:none;
+  font:700 clamp(17px,2vw,23px)/1.35 'Barlow',sans-serif;
 }
-
-.service-card.large{
-  grid-row:span 2;
-  min-height:658px;
-}
-
-.service-media{
-  position:absolute;
-  inset:0;
-  opacity:1;
-}
-
-.service-media img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  filter:none;
-}
-
-.service-overlay{
-  position:absolute;
-  inset:0;
-  background:rgba(16,21,25,.50);
-}
-
-.service-content{
-  position:relative;
-  z-index:1;
-  padding:30px 28px;
-  display:flex;
-  flex-direction:column;
-  justify-content:flex-end;
-  height:100%;
-}
-
-.service-title{
-  font-family:'Bebas Neue',sans-serif;
-  font-size:36px;
-  letter-spacing:.8px;
-  line-height:.96;
-  margin:16px 0 12px;
-  color:#ffffff;
-  text-shadow:none;
-}
-
-.service-desc{
-  color:rgba(255,255,255,.88);
-  font-size:15px;
-  line-height:1.82;
-  max-width:420px;
-  text-shadow:none;
-}
-
-.service-link{
-  margin-top:18px;
-  display:inline-flex;
-  align-items:center;
-  gap:10px;
-  color:#ffffff;
-  text-decoration:none;
-  font:800 12px/1 'Barlow Condensed',sans-serif;
-  text-transform:uppercase;
-  letter-spacing:2px;
-}
-
-.service-link span{
-  color:#aa4238;
-}
-
+.shop-services a::after {content:'›'; font:400 25px/1 sans-serif}
+.shop-services a:hover {text-decoration:underline; text-underline-offset:4px}
+.services .container {max-width:1000px}
+.services .section-title {margin-bottom:24px}
 .showcase-head{display:flex;justify-content:space-between;gap:28px;align-items:end;flex-wrap:wrap;margin-bottom:38px}
 .case-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .case-card{
-  border:1px solid var(--line);border-radius:28px;background:#ffffff;overflow:hidden;box-shadow:none}
+  border:1px solid var(--line);border-radius:28px;background:#fff;overflow:hidden;box-shadow:none}
 .case-card.wide{grid-column:1/-1}
 .compare{
   position:relative;height:510px;background:#dfe4ea;overflow:hidden;cursor:ew-resize
@@ -370,55 +302,55 @@ nav{
 .compare .after{z-index:1}
 .compare .before{z-index:2;clip-path:inset(0 50% 0 0);filter:none}
 .compare .divider{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;z-index:3;transform:translateX(-50%)}
-.compare .handle{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;width:56px;height:56px;border-radius:50%;background:#ffffff;color:#18212b;display:grid;place-items:center;font:800 20px/1 sans-serif;box-shadow:none}
+.compare .handle{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;width:56px;height:56px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font:800 20px/1 sans-serif;box-shadow:none}
 .compare-labels{position:absolute;inset:auto 16px 16px 16px;z-index:4;display:flex;justify-content:space-between;gap:10px}
 .compare-label{padding:8px 12px;border-radius:999px;font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase}
-.compare-label.before{background:rgba(0,0,0,.72);color: rgba(255,255,255,.96);border:1px solid rgba(255,255,255,.12)}
-.compare-label.after{background:rgba(170,66,56,.92);color:#18212b}
+.compare-label.before{background:rgba(0,0,0,.72);color: #fff;border:1px solid rgba(255,255,255,.12)}
+.compare-label.after{background:var(--red);color:#fff}
 .case-copy{padding:22px 24px 24px}
 .case-title{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:10px}
 .case-title h3{font-family:'Bebas Neue',sans-serif;font-size:34px;line-height:.95;letter-spacing:.8px}
-.case-tag{padding:8px 12px;border-radius:999px;border:1px solid rgba(170,66,56,.35);background:rgba(170,66,56,.12);font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase;color:#18212b;white-space:nowrap}
+.case-tag{padding:8px 12px;border-radius:999px;border:1px solid rgba(170,66,56,.35);background:rgba(170,66,56,.12);font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase;color:#000;white-space:nowrap}
 .case-copy p{color:var(--muted);font-size:15px;line-height:1.78}
 .static-split{display:grid;grid-template-columns:1fr 1fr;height:400px}
 .static-half{position:relative;overflow:hidden}
 .static-half img{width:100%;height:100%;object-fit:cover}
 .static-half.before img{filter:none}
 .static-label{position:absolute;left:14px;bottom:14px;padding:7px 11px;border-radius:999px;font:800 10px/1 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase}
-.static-label.before{background:rgba(0,0,0,.72);color: rgba(255,255,255,.96);border:1px solid rgba(255,255,255,.12)}
-.static-label.after{background:rgba(170,66,56,.92);color:#18212b}
+.static-label.before{background:rgba(0,0,0,.72);color: #fff;border:1px solid rgba(255,255,255,.12)}
+.static-label.after{background:var(--red);color:#fff}
 
 .story-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:18px}
-.story-panel,.metrics-panel{border:1px solid var(--line);border-radius:28px;background:#ffffff;box-shadow:none}
+.story-panel,.metrics-panel{border:1px solid var(--line);border-radius:28px;background:#fff;box-shadow:none}
 .story-panel{padding:34px 32px}
 .story-panel p{color:var(--muted);font-size:16px;line-height:1.92}
 .metric-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px}
 .metric-card{padding:22px 22px;border:1px solid var(--line);border-radius:22px;background:rgba(255,255,255,.02)}
-.metric-card strong{display:block;font-family:'Bebas Neue',sans-serif;font-size:52px;line-height:1;color:#18212b;letter-spacing:.8px}
+.metric-card strong{display:block;font-family:'Bebas Neue',sans-serif;font-size:52px;line-height:1;color:#000;letter-spacing:.8px}
 .metric-card span{display:block;margin-top:6px;color:var(--silver);font:800 12px/1.45 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase}
 .metric-card p{margin-top:10px;color:var(--muted);font-size:14px;line-height:1.72}
 
 .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-.review-card{border:1px solid var(--line);border-radius:26px;background:#ffffff;padding:28px;box-shadow:none}
+.review-card{border:1px solid var(--line);border-radius:26px;background:#fff;padding:28px;box-shadow:none}
 .review-stars{color:var(--red);letter-spacing:3px;font-size:15px;margin-bottom:14px}
-.review-card p{color:#2c3640;font-size:15px;line-height:1.82;font-style:italic}
+.review-card p{color:#000;font-size:15px;line-height:1.82;font-style:italic}
 .review-meta{margin-top:20px;color:var(--muted);font-size:13px}
-.review-meta strong{display:block;color:#18212b;font:800 15px/1.2 'Barlow Condensed',sans-serif;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
-.review-banner{margin-top:18px;padding:24px 28px;border:1px solid var(--line);border-radius:26px;background:#ffffff;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.review-meta strong{display:block;color:#000;font:800 15px/1.2 'Barlow Condensed',sans-serif;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.review-banner{margin-top:18px;padding:24px 28px;border:1px solid var(--line);border-radius:26px;background:#fff;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
 .review-banner strong{font-family:'Bebas Neue',sans-serif;font-size:40px;line-height:.95;letter-spacing:1px}
 
 .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px}
 .faq-list{border-top:1px solid var(--line)}
 .faq-item{border-bottom:1px solid var(--line)}
-.faq-q{width:100%;background:none;border:none;color:#18212b;text-align:left;padding:22px 0;display:flex;justify-content:space-between;gap:16px;align-items:center;font:800 18px/1.4 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.8px;cursor:pointer}
+.faq-q{width:100%;background:none;border:none;color:#000;text-align:left;padding:22px 0;display:flex;justify-content:space-between;gap:16px;align-items:center;font:800 18px/1.4 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.8px;cursor:pointer}
 .faq-q span:last-child{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--red);font-size:20px;flex-shrink:0}
 .faq-a{max-height:0;overflow:hidden;color:var(--muted);font-size:15px;line-height:1.8;transition:max-height .28s ease,padding-bottom .28s ease}
 .faq-item.open .faq-a{max-height:220px;padding-bottom:20px}
-.faq-item.open .faq-q span:last-child{background:var(--red);border-color:var(--red);color:#18212b}
+.faq-item.open .faq-q span:last-child{background:var(--red);border-color:var(--red);color:#000}
 
-.contact-wrap{border:1px solid var(--line);border-radius:32px;background:#ffffff;overflow:hidden;box-shadow:none}
+.contact-wrap{border:1px solid var(--line);border-radius:32px;background:#fff;overflow:hidden;box-shadow:none}
 .contact-grid{display:grid;grid-template-columns:.95fr 1.05fr}
-.contact-info{padding:40px 34px;background:#ffffff;border-right:1px solid var(--line)}
+.contact-info{padding:40px 34px;background:#fff;border-right:1px solid var(--line)}
 .contact-info h3{font-family:'Bebas Neue',sans-serif;font-size:56px;line-height:.92;letter-spacing:1px;margin-bottom:14px}
 .contact-info p{color:var(--muted);font-size:16px;line-height:1.82;margin-bottom:26px}
 .contact-phone{display:block;text-decoration:none;font-family:'Bebas Neue',sans-serif;font-size:58px;line-height:.92;letter-spacing:1.6px;color:var(--red);margin-bottom:28px}
@@ -431,12 +363,12 @@ nav{
 .form-group.full{grid-column:1/-1}
 .form-group label{font:800 12px/1 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--silver)}
 .form-input,.form-textarea,select.form-input{
-  width:100%;border:1px solid var(--line);background:rgba(255,255,255,.82);color:#18212b;
+  width:100%;border:1px solid var(--line);background:rgba(255,255,255,.82);color:#000;
   min-height:54px;padding:0 16px;border-radius:16px;outline:none;font:500 15px/1.2 'Barlow',sans-serif;transition:.18s ease
 }
 .form-textarea{min-height:130px;padding:16px;resize:vertical}
 .form-input:focus,.form-textarea:focus{border-color:rgba(170,66,56,.45);box-shadow:none}
-select.form-input option{background:#0f131a;color:#18212b}
+select.form-input option{background:#fff;color:#000}
 
 .owner-section{
   position:relative;
@@ -445,7 +377,7 @@ select.form-input option{background:#0f131a;color:#18212b}
   border:1px solid var(--line);
   border-radius:32px;
   overflow:hidden;
-  background:#ffffff;
+  background:#fff;
   box-shadow:none;
 }
 .owner-grid{
@@ -479,7 +411,7 @@ select.form-input option{background:#0f131a;color:#18212b}
   border-radius:999px;
   border:1px solid rgba(255,255,255,.12);
   background:rgba(7,8,10,.72);
-  color:#18212b;
+  color:#000;
   font:800 11px/1 'Barlow Condensed',sans-serif;
   letter-spacing:2px;
   text-transform:uppercase;
@@ -505,10 +437,10 @@ select.form-input option{background:#0f131a;color:#18212b}
   margin-bottom:24px;
 }
 .owner-quote{
-  background:#ffffff;
+  background:#fff;
   border-radius: 24px;
   padding: 32px;
-  color: #374151;
+  color: #292929;
   line-height: 1.8;
   font-size: 18px;
   border-left: 4px solid #e03131;
@@ -533,7 +465,7 @@ select.form-input option{background:#0f131a;color:#18212b}
 }
 .owner-point strong{
   display:block;
-  color:#18212b;
+  color:#000;
   font:800 13px/1.3 'Barlow Condensed',sans-serif;
   letter-spacing:2px;
   text-transform:uppercase;
@@ -547,13 +479,13 @@ select.form-input option{background:#0f131a;color:#18212b}
 }
 
 footer{padding:34px 0 46px}
-.footer-shell{border:1px solid var(--line);border-radius:28px;background:#ffffff;padding:28px;display:grid;grid-template-columns:1.25fr .75fr .75fr .9fr;gap:18px}
+.footer-shell{border:1px solid var(--line);border-radius:28px;background:#fff;padding:28px;display:grid;grid-template-columns:1.25fr .75fr .75fr .9fr;gap:18px}
 .footer-brand img{height:60px;width:auto;margin-bottom:16px}
 .footer-brand p{max-width:320px;color:var(--muted);font-size:14px;line-height:1.8}
-.footer-col h4{font:800 12px/1 'Barlow Condensed',sans-serif;letter-spacing:2.4px;text-transform:uppercase;color:#18212b;margin-bottom:14px}
+.footer-col h4{font:800 12px/1 'Barlow Condensed',sans-serif;letter-spacing:2.4px;text-transform:uppercase;color:#000;margin-bottom:14px}
 .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
 .footer-col a{color:var(--muted);text-decoration:none;font-size:14px}
-.footer-col a:hover{color:#18212b}
+.footer-col a:hover{color:#000}
 .footer-bottom{margin-top:16px;color:var(--muted-2);font-size:13px}
 
 .compare-labels{
@@ -584,7 +516,7 @@ footer{padding:34px 0 46px}
   text-decoration:none;
   border:1px solid var(--line);
   background:rgba(255,255,255,.82);
-  color:#18212b;
+  color:#000;
   font:800 12px/1 'Barlow Condensed',sans-serif;
   letter-spacing:1.8px;
   text-transform:uppercase;
@@ -592,15 +524,14 @@ footer{padding:34px 0 46px}
   cursor:pointer;
 }
 .address-btn:hover{
-  background:#ffffff;
+  background:#fff;
   border-color:rgba(18,28,45,.18);
 }
 
 @media (max-width: 1180px){
   .hero-grid,.grid-2,.story-grid,.faq-grid,.contact-grid{grid-template-columns:1fr}
   .hero-visual{min-height:620px}
-  .services-grid,.reviews-grid{grid-template-columns:1fr 1fr}
-  .service-card.large{grid-row:auto;min-height:360px;grid-column:1/-1}
+  .reviews-grid{grid-template-columns:1fr 1fr}
   .trust-grid{grid-template-columns:repeat(3,1fr)}
   .footer-shell{grid-template-columns:1fr 1fr}
 }
@@ -625,7 +556,7 @@ footer{padding:34px 0 46px}
   .hero-card-top{display:block}
   .hero-badge{display:inline-flex;margin-top:12px}
   .hero-proof-item{height:112px}
-  .trust-grid,.services-grid,.case-grid,.reviews-grid,.metric-list,.footer-shell,.form-grid{grid-template-columns:1fr}
+  .trust-grid,.case-grid,.reviews-grid,.metric-list,.footer-shell,.form-grid{grid-template-columns:1fr}
   .case-card.wide{grid-column:auto}
   .compare,.case-card:not(.wide) .compare,.static-split{height:auto}
   .static-split{grid-template-columns:1fr}
@@ -648,7 +579,7 @@ footer{padding:34px 0 46px}
 
 /* === Dark header/footer treatment === */
 nav{
-  background:#2c3034;
+  background:#000;
   border-bottom:1px solid rgba(255,255,255,.08);
   box-shadow:none;
 }
@@ -678,7 +609,7 @@ nav::after{
 }
 .nav-links a:not(.btn),
 .nav-links a{
-  color:rgba(239,244,248,.84);
+  color:#fff;
 }
 .nav-links a:not(.btn):hover,
 .nav-links a:not(.btn).active,
@@ -686,7 +617,7 @@ nav::after{
   color:#ffffff;
   background:rgba(255,255,255,.10);
 }
-.nav-phone{color:rgba(236,242,247,.90)}
+.nav-phone{color:#fff}
 .nav-links .btn,
 .nav-links .cta{
   color:#ffffff !important;
@@ -697,9 +628,9 @@ footer{padding:30px 0 46px}
   position:relative;
   overflow:hidden;
   border:1px solid rgba(255,255,255,.08);
-  background:#2c3034;
+  background:#000;
   box-shadow:none;
-  color:rgba(238,243,247,.88);
+  color:#fff;
 }
 .footer-shell::before{
   content:"";
@@ -722,7 +653,7 @@ footer{padding:30px 0 46px}
 }
 .footer-brand p{
   max-width:320px;
-  color:rgba(226,234,241,.78);
+  color:#fff;
   font-size:14px;
   line-height:1.8;
 }
@@ -730,7 +661,7 @@ footer{padding:30px 0 46px}
   color:#ffffff;
 }
 .footer-col a{
-  color:rgba(226,234,241,.82);
+  color:#fff;
   text-decoration:none;
   font-size:14px;
 }
@@ -748,14 +679,14 @@ footer{padding:30px 0 46px}
 }
 .footer-bottom{
   margin:0;
-  color:#46515d;
+  color:#292929;
   font-size:13px;
   line-height:1.6;
   text-align:center;
 }
 .footer-credit{
   margin:0;
-  color:#3f4c59;
+  color:#292929;
   font-size:13px;
   line-height:1.6;
   text-align:center;
@@ -774,12 +705,12 @@ footer{padding:30px 0 46px}
   flex-wrap:wrap;
   gap:10px 16px;
   margin-top:10px;
-  color:#46515d;
+  color:#292929;
   font-size:13px;
 }
 .footer-legal a,
 .footer-legal button{
-  color:#46515d;
+  color:#292929;
   background:none;
   border:0;
   padding:0;
@@ -845,15 +776,13 @@ footer{padding:30px 0 46px}
 
 /* === Hours and self-pay SEO additions === */
 .nav-side{display:flex;flex-direction:column;align-items:flex-end;gap:4px;white-space:nowrap}
-.nav-hours{font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:rgba(236,242,247,.76)}
-.hero-hours{display:flex;align-items:center;gap:10px;margin:0 0 22px;color:var(--muted);font:700 13px/1.4 'Barlow Condensed',sans-serif;letter-spacing:1.5px;text-transform:uppercase}
-.hero-hours strong{color:var(--text);font-weight:800}
-.hero-hours span{padding-left:10px;border-left:1px solid var(--line-strong)}
-.cash-repair-panel{border:1px solid var(--line);border-radius:32px;background:#ffffff;box-shadow:none;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.nav-hours{font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#fff}
+.hero-hours {margin-top:18px; color:#292929; font:600 14px/1.5 'Barlow',sans-serif}
+.cash-repair-panel{border:1px solid var(--line);border-radius:32px;background:#fff;box-shadow:none;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
 .cash-repair-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none}
 .cash-repair-list li{border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.72);padding:14px 16px;color:var(--silver);font:800 12px/1.4 'Barlow Condensed',sans-serif;letter-spacing:1.6px;text-transform:uppercase}
 @media (max-width: 1180px){.cash-repair-panel{grid-template-columns:1fr}.cash-repair-list{grid-template-columns:1fr}}
-@media (max-width: 860px){.nav-side{display:none}.hero-hours{align-items:flex-start;flex-direction:column;gap:4px}.hero-hours span{padding-left:0;border-left:0}.cash-repair-panel{padding:26px 20px}}
+@media (max-width: 860px){.nav-side{display:none}.cash-repair-panel{padding:26px 20px}}
 /* ── LOCAL SEO LINKS ── */
 .damage-ai-section{
   background:var(--site-bg);
@@ -881,7 +810,7 @@ footer{padding:30px 0 46px}
 .damage-ai-card{
   display:grid;
   grid-template-columns:minmax(0,1fr) 390px;
-  background:#ffffff;
+  background:#fff;
   border:1px solid var(--line);
   border-radius:12px;
   position:relative;
@@ -889,12 +818,12 @@ footer{padding:30px 0 46px}
 }
 .damage-ai-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--red)}
 .damage-ai-main{padding:38px;min-width:0}
-.damage-ai-side{border-left:1px solid var(--line);background:#f8f9fa;padding:38px}
+.damage-ai-side{border-left:1px solid var(--line);background:#fff;padding:38px}
 .damage-ai-progress{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:34px}
 .damage-ai-step-pill{
   border:1px solid var(--line);
   border-radius:8px;
-  background:#f5f7f9;
+  background:#fff;
   padding:15px 10px;
   color:var(--muted-2);
   font:800 13px/1 'Barlow Condensed',sans-serif;
@@ -920,7 +849,7 @@ footer{padding:30px 0 46px}
   width:100%;
   border:1px solid var(--line-strong);
   border-radius:8px;
-  background:#f8fafc;
+  background:#fff;
   color:var(--text);
   padding:18px 20px;
   font:700 16px/1.25 'Barlow',sans-serif;
@@ -957,7 +886,7 @@ footer{padding:30px 0 46px}
   min-height:230px;
   border:1px dashed rgba(170,66,56,.42);
   border-radius:10px;
-  background:#fafafa;
+  background:#fff;
   padding:34px;
   text-align:center;
   cursor:pointer;
@@ -967,7 +896,7 @@ footer{padding:30px 0 46px}
 .damage-upload-sub{color:var(--muted);line-height:1.6}
 .damage-file-input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;pointer-events:none}
 .damage-preview-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px;margin-top:18px}
-.damage-preview{position:relative;aspect-ratio:1/1;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#eef2f5}
+.damage-preview{position:relative;aspect-ratio:1/1;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
 .damage-preview img{width:100%;height:100%;object-fit:cover}
 .damage-remove{position:absolute;top:6px;right:6px;width:28px;height:28px;border:0;background:rgba(0,0,0,.78);color:#fff;cursor:pointer}
 .damage-side-title{font-family:'Bebas Neue',sans-serif;text-transform:uppercase;letter-spacing:2px;font-size:36px;margin-bottom:26px;color:var(--text)}
@@ -1022,7 +951,7 @@ footer{padding:30px 0 46px}
   font:700 15px/1.4 'Barlow',sans-serif;
   transition:background .18s ease,border-color .18s ease;
 }
-.rental-partner-link:hover{background:#fff7f6;border-color:#aa4238}
+.rental-partner-link:hover{background:#fff;border-color:#aa4238}
 .rental-partner-link:focus-visible{outline:3px solid var(--red);outline-offset:4px}
 @media(max-width:1024px){
   .rental-partner-card{grid-template-columns:140px minmax(0,1fr);gap:24px;padding:28px}
@@ -1041,14 +970,14 @@ footer{padding:30px 0 46px}
   padding:16px;
   border:1px solid var(--line);
   border-radius:16px;
-  background:#f8fafc;
+  background:#fff;
 }
 .customer-help-box{
   margin-top:20px;
   padding:18px;
   border:1px solid rgba(170,66,56,.18);
   border-radius:10px;
-  background:#f8f9fa;
+  background:#fff;
 }
 .customer-help-title{
   font:900 22px/1 'Barlow Condensed',sans-serif;
@@ -1120,7 +1049,7 @@ footer{padding:30px 0 46px}
   padding:16px 18px;
   border:1px solid var(--line-strong);
   border-radius:10px;
-  background:#ffffff;
+  background:#fff;
   box-shadow:none;
 }
 .cookie-banner.active{display:flex}
@@ -1181,10 +1110,20 @@ footer{padding:30px 0 46px}
 }
 .nav-links .nav-estimate{background:#aa4238;color:#fff !important;box-shadow:none}
 .nav-links .nav-estimate:hover{background:#92392f;color:#fff !important}
+@media (max-width:860px) {
+  .hero-copy {padding:30px 16px 26px; text-align:center}
+  .hero-title {margin-bottom:16px}
+  .hero-title .subline {margin-top:4px; color:#000; letter-spacing:2px}
+  .hero-copy p {max-width:32ch; margin:0 auto 20px; color:#202020; font-size:16px; line-height:1.45; text-wrap:balance}
+  .hero-copy .hero-actions {display:grid; width:min(100%,260px); margin:0 auto; gap:9px}
+  .hero-copy .btn {min-height:48px}
+  .hero-hours {margin-top:16px; font-size:14px; text-wrap:balance}
+  .hero-visual {display:none}
+}
 </style>
-<link rel="stylesheet" href="assets/css/matte.css">
-<link rel="stylesheet" href="assets/css/site-navigation.css">
-<script defer src="assets/js/site-navigation.js"></script>
+<link rel="stylesheet" href="assets/css/matte.css?v=20261201-contrast">
+<link rel="stylesheet" href="assets/css/site-navigation.css?v=20261201-contrast">
+<script defer src="assets/js/site-navigation.js?v=20261201-keyboard"></script>
 </head>
 <body>
 <nav>
@@ -1218,16 +1157,16 @@ footer{padding:30px 0 46px}
     <div class="hero-shell">
       <div class="hero-grid">
         <div class="hero-copy">
-       <h1 class="hero-title" id="hero-heading">
-        <span class="hero-topline">AUTO BODY <span class="accent">&amp;</span></span>
-        <span class="subline"> 24 Hour Towing</span>
-      </h1>
-        <p>For more than two decades, Car Craft has repaired everything from bumper damage, scratches, and dents to full collision and insurance claim work. Free estimates are available Monday through Friday.</p>
-        <div class="hero-hours"><strong>Hours:</strong> Mon–Fri, 8:30 AM–4:30 PM <span>Free estimates</span></div>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#estimate" data-estimate-open>Start Photo Estimate</a>
-          <a class="btn btn-secondary" href="#work">See Real Repairs</a>
-        </div>
+          <h1 class="hero-title" id="hero-heading">
+            <span class="hero-topline">Auto Body <span class="accent">&amp;</span></span>
+            <span class="subline">24-Hour Towing</span>
+          </h1>
+          <p>Collision repair, paint work, and free estimates in West Hartford, CT.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#estimate" data-estimate-open>Start Photo Estimate</a>
+            <a class="btn btn-secondary" href="#work">See Real Repairs</a>
+          </div>
+          <div class="hero-hours">Shop hours · Mon–Fri, 8:30 AM–4:30 PM</div>
         </div>
         <div class="hero-visual">
           <img class="hero-main-image" src="assets/images/branding/carcraft-storefront.png" alt="Car Craft Auto Body &amp; Towing in West Hartford">
@@ -1364,53 +1303,16 @@ footer{padding:30px 0 46px}
 
 <section class="section services" id="services">
   <div class="container">
-    <div class="services-top">
-      <div>
-        <h2 class="section-title">Body Work &amp; Towing</h2>
-      </div>
-    </div>
-
-    <div class="services-grid">
-      <article class="service-card large">
-        <div class="service-media"><img src="assets/images/vehicles/repair-nissan-after.png" alt="Nissan repaired by Car Craft"></div>
-        <div class="service-overlay"></div>
-        <div class="service-content">
-          <h3 class="service-title">Collision Repair & Auto Body</h3>
-          <p class="service-desc">From bumper damage to major front-end and multi-panel repairs, we restore vehicles with factory-minded precision, clean fitment, and paint-matched finishes.</p>
-          <a class="service-link" href="contact.html"><span>→</span> Get a free estimate</a>
-        </div>
-      </article>
-
-      <article class="service-card">
-        <div class="service-media"><img src="assets/images/ui/towing-truck.png" alt="Vehicle before collision repair"></div>
-        <div class="service-overlay"></div>
-        <div class="service-content">
-          <h3 class="service-title">24-Hour Towing</h3>
-          <p class="service-desc">Prompt towing, emergency response, and a shop that can handle the repair after the tow is complete.</p>
-          <a class="service-link" href="tel:8609531966"><span>→</span> Call now</a>
-        </div>
-      </article>
-
-      <article class="service-card">
-        <div class="service-media"><img src="assets/images/vehicles/repair-subaru-after.png" alt="Subaru after repair"></div>
-        <div class="service-overlay"></div>
-        <div class="service-content">
-          <h3 class="service-title">Used Car Sales</h3>
-          <p class="service-desc">Quality used vehicles, fair pricing, and a shop background that understands condition, repair quality, and presentation.</p>
-          <a class="service-link" href="contact.html"><span>→</span> Ask about inventory</a>
-        </div>
-      </article>
-
-      <article class="service-card">
-        <div class="service-media"><img src="assets/images/vehicles/repair-mercedes-before.png" alt="Damaged vehicle before repair"></div>
-        <div class="service-overlay"></div>
-        <div class="service-content">
-          <h3 class="service-title">Insurance Claim Support</h3>
-          <p class="service-desc">We coordinate with insurance companies so customers are not left guessing about the next step.</p>
-          <a class="service-link" href="contact.html"><span>→</span> Start your estimate</a>
-        </div>
-      </article>
-    </div>
+    <h2 class="section-title">Body Work &amp; Towing</h2>
+    <ul class="shop-services">
+      <li><a href="auto-body-repair-west-hartford.html">Collision &amp; Auto Body Repair</a></li>
+      <li><a href="bumper-repair-west-hartford.html">Bumper Repair</a></li>
+      <li><a href="fender-repair-west-hartford.html">Fender Repair</a></li>
+      <li><a href="car-repainting-west-hartford.html">Car Repainting</a></li>
+      <li><a href="tel:8609531966">Call for 24-Hour Towing</a></li>
+      <li><a href="contact.html">Insurance Claim Support</a></li>
+      <li><a href="inventory.html">Used Car Sales</a></li>
+    </ul>
   </div>
 </section>
 

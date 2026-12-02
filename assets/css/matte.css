@@ -1,8 +1,8 @@
 :root {
-  --site-bg: #fafbfc;
-  --bg: #fafbfc;
-  --panel-2: #f7f8f9;
-  --panel-3: #f0f2f4;
+  --site-bg: #fff;
+  --bg: #fff;
+  --panel-2: #fff;
+  --panel-3: #fff;
   --red: #aa4238;
   --red-bright: #aa4238;
   --shadow: none;
@@ -24,14 +24,13 @@
   color: white;
 }
 .btn-secondary, .address-btn, .rental-partner-link {
-  background: #ffffff;
+  background: #fff;
   border: 1px solid #c7cdd2;
-  color: #302f2c;
+  color: #000;
 }
-.btn-secondary:hover, .address-btn:hover, .rental-partner-link:hover {background: #f1f3f5; color: #252421}
+.btn-secondary:hover, .address-btn:hover, .rental-partner-link:hover {background: #fff; color: #000}
 :is(a,button,input,textarea,select,[tabindex]):focus-visible {outline: 3px solid #54758a; outline-offset: 3px}
-.service-content {justify-content: flex-end}
-.service-link span, .owner-photo-badge, .faq-item.open .faq-q span:last-child {color: white}
+.owner-photo-badge, .faq-item.open .faq-q span:last-child {color: white}
 .footer-col ul, .policy-services {list-style: none; padding: 0}
 .policy-services {display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0}
 .policy-services a {color: inherit}

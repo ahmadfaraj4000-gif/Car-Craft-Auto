@@ -1,13 +1,13 @@
 :root{
-  --bg:#f3f4f6;
-  --panel:#ffffff;
-  --panel-3:#edf1f4;
+  --bg:#fff;
+  --panel:#fff;
+  --panel-3:#fff;
   --line:rgba(18,28,45,.10);
-  --text:#16202b;
-  --muted:#5f6975;
+  --text:#000;
+  --muted:#292929;
   --red:#aa4238;
   --red-bright:#aa4238;
-  --silver:#3f4c59;
+  --silver:#000;
   --shadow:0 22px 60px rgba(15,23,42,.10);
   --shadow-soft:0 12px 30px rgba(15,23,42,.08);
   --nav-h:82px;
@@ -16,7 +16,7 @@
 html{scroll-behavior:smooth}
 body{
   font-family:'Barlow',sans-serif;
-  background:#fafbfc;
+  background:#fff;
   color:var(--text);
   overflow-x:hidden;
 }
@@ -34,7 +34,7 @@ a{color:inherit}
 nav{
   position:fixed;top:0;left:0;right:0;z-index:1000;
   height:var(--nav-h);
-  background:#2c3034;
+  background:#000;
   border-bottom:1px solid rgba(255,255,255,.08);
   box-shadow:none;
 }
@@ -49,13 +49,13 @@ nav::after{
 .nav-links a:not(.btn){
   text-decoration:none;padding:10px 14px;border-radius:999px;
   font:700 13px/1 'Barlow Condensed',sans-serif;
-  letter-spacing:1.9px;text-transform:uppercase;color:rgba(239,244,248,.84);
+  letter-spacing:1.9px;text-transform:uppercase;color:#fff;
   transition:.22s ease;
 }
 .nav-links a:not(.btn):hover{color:#fff;background:rgba(255,255,255,.10)}
 .nav-side{display:flex;flex-direction:column;align-items:flex-end;gap:4px;white-space:nowrap}
-.nav-phone{font-weight:700;color:rgba(236,242,247,.90)}
-.nav-hours{font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:rgba(236,242,247,.76)}
+.nav-phone{font-weight:700;color:#fff}
+.nav-hours{font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#fff}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:10px;
   min-height:54px;padding:0 24px;border-radius:16px;text-decoration:none;
@@ -72,7 +72,7 @@ nav::after{
 }
 .hero-shell{
   border:1px solid var(--line);
-  background:#ffffff;
+  background:#fff;
   border-radius:34px;
   overflow:hidden;
   box-shadow:none;
@@ -80,7 +80,7 @@ nav::after{
 }
 .hero-shell::before{
   content:"";position:absolute;inset:0;
-  background:rgba(250,249,247,.9);
+  background:#fff;
   z-index:1;
 }
 .hero-copy{position:relative;z-index:2;padding:80px 64px 70px;max-width:850px}
@@ -96,7 +96,7 @@ nav::after{
 .panel{
   border:1px solid var(--line);
   border-radius:28px;
-  background:#ffffff;
+  background:#fff;
   box-shadow:none;
   padding:34px 32px;
 }
@@ -124,7 +124,7 @@ nav::after{
   border-radius:30px;
   padding:38px;
   color:#fff;
-  background:#2c3034;
+  background:#000;
   border:1px solid rgba(255,255,255,.08);
   box-shadow:none;
 }
@@ -135,7 +135,7 @@ nav::after{
   letter-spacing:1px;
   margin-bottom:14px;
 }
-.dark-cta p{max-width:720px;color:rgba(236,242,247,.78);font-size:16px;line-height:1.85}
+.dark-cta p{max-width:720px;color:#fff;font-size:16px;line-height:1.85}
 .local-links{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
 .local-links a{
   display:block;
@@ -153,13 +153,13 @@ nav::after{
   text-transform:uppercase;
   margin-bottom:8px;
 }
-.local-links span{color:rgba(236,242,247,.70);font-size:14px;line-height:1.6}
+.local-links span{color:#fff;font-size:14px;line-height:1.6}
 footer{padding:30px 0 46px}
 .footer-shell{
   border:1px solid rgba(255,255,255,.08);
-  background:#2c3034;
+  background:#000;
   box-shadow:none;
-  color:rgba(238,243,247,.88);
+  color:#fff;
   border-radius:28px;
   padding:28px;
   display:grid;
@@ -173,7 +173,7 @@ footer{padding:30px 0 46px}
   background:#3a3736;
 }
 .footer-brand img{height:58px;margin-bottom:14px}
-.footer-brand p,.footer-col a,.footer-col p{color:rgba(226,234,241,.78);font-size:14px;line-height:1.8;text-decoration:none;display:block;margin-bottom:8px}
+.footer-brand p,.footer-col a,.footer-col p{color:#fff;font-size:14px;line-height:1.8;text-decoration:none;display:block;margin-bottom:8px}
 .footer-col h4{font:800 12px/1 'Barlow Condensed',sans-serif;letter-spacing:2.4px;text-transform:uppercase;color:#fff;margin-bottom:14px}
 .footer-col a:hover{color:#fff}
 
@@ -183,7 +183,7 @@ footer{padding:30px 0 46px}
 .mini-card{
   border:1px solid var(--line);
   border-radius:24px;
-  background:#ffffff;
+  background:#fff;
   padding:26px 24px;
   box-shadow:none;
 }
@@ -204,7 +204,7 @@ footer{padding:30px 0 46px}
   border-radius:999px;
   border:1px solid rgba(255,255,255,.10);
   background:rgba(255,255,255,.055);
-  color:rgba(236,242,247,.82);
+  color:#fff;
   padding:0 16px;
   font:800 12px/1 'Barlow Condensed',sans-serif;
   letter-spacing:1.8px;
@@ -216,7 +216,7 @@ footer{padding:30px 0 46px}
   width:100%;
   background:none;
   border:none;
-  color:#18212b;
+  color:#000;
   text-align:left;
   padding:22px 0;
   display:flex;
@@ -268,9 +268,9 @@ footer{padding:30px 0 46px}
 .repair-guide {padding-top: calc(var(--nav-h) + 48px)}
 .repair-intro {display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:clamp(24px,5vw,72px)}
 .repair-intro h1 {font:700 clamp(52px,6vw,88px)/.98 'Bebas Neue',sans-serif; margin-bottom:18px}
-.repair-guide p {font-size:18px; line-height:1.65; color:#494846}
-.repair-intro img {display:block; width:100%; max-height:560px; object-fit:contain; background:#f0f2f4; border-radius:16px}
-.repair-intro figcaption {margin-top:8px; font-size:14px; color:#53524f}
+.repair-guide p {font-size:18px; line-height:1.65; color:#292929}
+.repair-intro img {display:block; width:100%; max-height:560px; object-fit:contain; background:#fff; border-radius:16px}
+.repair-intro figcaption {margin-top:8px; font-size:14px; color:#292929}
 .repair-details {max-width:760px; margin:52px auto}
 .repair-details section {border-top:1px solid #ccc9c3; padding:25px 0}
 .repair-details h2 {font:700 clamp(26px,3vw,36px)/1.15 'Barlow',sans-serif; margin-bottom:12px}

@@ -53,19 +53,19 @@
 </script>
 <style>
 :root{
-  --bg:#f3f4f6;
-  --bg-soft:#e9edf1;
-  --panel:#ffffff;
-  --panel-2:#f4f6f8;
-  --panel-3:#edf1f4;
+  --bg:#fff;
+  --bg-soft:#fff;
+  --panel:#fff;
+  --panel-2:#fff;
+  --panel-3:#fff;
   --line:rgba(18,28,45,.10);
   --line-strong:rgba(18,28,45,.18);
-  --text:#16202b;
-  --muted:#5f6975;
-  --muted-2:#7b8793;
+  --text:#000;
+  --muted:#292929;
+  --muted-2:#292929;
   --red:#aa4238;
   --red-bright:#aa4238;
-  --silver:#3f4c59;
+  --silver:#000;
   --shadow:0 22px 60px rgba(15,23,42,.10);
   --shadow-soft:0 12px 30px rgba(15,23,42,.08);
   --nav-h:82px;
@@ -74,7 +74,7 @@
 html{scroll-behavior:smooth}
 body{
   font-family:'Barlow',sans-serif;
-  background:#fafbfc;
+  background:#fff;
   color:var(--text);
   overflow-x:hidden;
 }
@@ -101,8 +101,8 @@ nav{
 .section-title .accent{color:var(--red)}
 .section-sub{max-width:720px;color:var(--muted);font-size:17px;line-height:1.8}
 .hero{padding-top:calc(var(--nav-h) + 42px);padding-bottom:30px}
-.hero-shell{position:relative;border:1px solid var(--line);background:#ffffff;border-radius:34px;overflow:hidden;box-shadow:none}
-.hero-shell::before{content:"";position:absolute;inset:0;background:rgba(250,249,247,.9);z-index:1}
+.hero-shell{position:relative;border:1px solid var(--line);background:#fff;border-radius:34px;overflow:hidden;box-shadow:none}
+.hero-shell::before{content:"";position:absolute;inset:0;background:#fff;z-index:1}
 .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.02fr .98fr;align-items:stretch}
 .hero-copy{padding:72px 58px 60px}
 .hero-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(64px,9vw,126px);line-height:.87;letter-spacing:1.4px;margin-bottom:18px}
@@ -117,9 +117,9 @@ nav{
 .hero-art{position:relative;min-height:560px;background:#dfe4ea}
 .hero-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.02) brightness(.96)}
 .hero-art::after{content:"";position:absolute;inset:0;background:transparent}
-.contact-wrap{border:1px solid var(--line);border-radius:32px;background:#ffffff;overflow:hidden;box-shadow:none}
+.contact-wrap{border:1px solid var(--line);border-radius:32px;background:#fff;overflow:hidden;box-shadow:none}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;align-items:start}
-.contact-info{padding:46px 38px;background:#ffffff;border-right:1px solid var(--line)}
+.contact-info{padding:46px 38px;background:#fff;border-right:1px solid var(--line)}
 .contact-info h3{font-family:'Bebas Neue',sans-serif;font-size:64px;line-height:.92;letter-spacing:1px;margin-bottom:14px}
 .contact-info p{color:var(--muted);font-size:16px;line-height:1.82;margin-bottom:26px}
 .contact-phone{display:block;text-decoration:none;font-family:'Bebas Neue',sans-serif;font-size:62px;line-height:.92;letter-spacing:1.6px;color:var(--red);margin-bottom:28px}
@@ -134,22 +134,22 @@ nav{
 .form-input,.form-textarea,select.form-input{width:100%;border:1px solid var(--line);background:rgba(255,255,255,.82);color:var(--text);min-height:56px;padding:0 16px;border-radius:16px;outline:none;font:500 15px/1.2 'Barlow',sans-serif;transition:.18s ease;box-shadow:none}
 .form-textarea{min-height:170px;padding:16px;resize:vertical}
 .form-input:focus,.form-textarea:focus{border-color:rgba(170,66,56,.45);box-shadow:none}
-select.form-input option{background:#ffffff;color:var(--text)}
+select.form-input option{background:#fff;color:var(--text)}
 .address-actions,.contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
 .address-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:999px;text-decoration:none;border:1px solid var(--line);background:rgba(255,255,255,.82);color:var(--text);font:800 12px/1 'Barlow Condensed',sans-serif;letter-spacing:1.8px;text-transform:uppercase;transition:.18s ease;cursor:pointer}
 .address-btn:hover{background:#fff;border-color:rgba(18,28,45,.18)}
 .note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
-.note-card{padding:22px;border:1px solid var(--line);border-radius:22px;background:#ffffff;box-shadow:none}
+.note-card{padding:22px;border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:none}
 .note-card strong{display:block;font:800 13px/1.3 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--text);margin-bottom:8px}
 .note-card p{color:var(--muted);font-size:14px;line-height:1.75}
-.footer-shell{border:1px solid var(--line);border-radius:28px;background:#ffffff;padding:28px;display:grid;grid-template-columns:1.25fr .75fr .75fr .9fr;gap:18px}
+.footer-shell{border:1px solid var(--line);border-radius:28px;background:#fff;padding:28px;display:grid;grid-template-columns:1.25fr .75fr .75fr .9fr;gap:18px}
 .footer-brand img{height:60px;width:auto;margin-bottom:16px}.footer-brand p{max-width:320px;color:var(--muted);font-size:14px;line-height:1.8}.footer-col h4{font:800 12px/1 'Barlow Condensed',sans-serif;letter-spacing:2.4px;text-transform:uppercase;color:var(--text);margin-bottom:14px}.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}.footer-col a{color:var(--muted);text-decoration:none;font-size:14px}.footer-col a:hover{color:var(--text)}.footer-bottom{margin-top:16px;color:var(--muted-2);font-size:13px}
 @media (max-width: 1180px){.hero-grid,.contact-grid,.note-grid,.footer-shell{grid-template-columns:1fr}.hero-art{min-height:420px}.contact-info{border-right:none;border-bottom:1px solid var(--line)}}
 @media (max-width: 860px){.nav-links,.nav-phone{display:none}.container{padding:0 18px}.hero{padding-top:calc(var(--nav-h) + 18px)}.hero-copy{padding:32px 20px 24px}.hero-title{font-size:clamp(56px,16vw,86px)}.hero-copy p{font-size:16px}.hero-art{min-height:360px}.contact-info,.contact-form{padding:28px 20px}.contact-phone{font-size:46px}.form-grid{grid-template-columns:1fr}.address-actions,.contact-actions{flex-direction:column;align-items:stretch}}
 
 /* === Dark header/footer treatment === */
 nav{
-  background:#2c3034;
+  background:#000;
   border-bottom:1px solid rgba(255,255,255,.08);
   box-shadow:none;
 }
@@ -179,7 +179,7 @@ nav::after{
 }
 .nav-links a:not(.btn),
 .nav-links a{
-  color:rgba(239,244,248,.84);
+  color:#fff;
 }
 .nav-links a:not(.btn):hover,
 .nav-links a:not(.btn).active,
@@ -187,7 +187,7 @@ nav::after{
   color:#ffffff;
   background:rgba(255,255,255,.10);
 }
-.nav-phone{color:rgba(236,242,247,.90)}
+.nav-phone{color:#fff}
 .nav-links .btn,
 .nav-links .cta{
   color:#ffffff !important;
@@ -198,9 +198,9 @@ footer{padding:30px 0 46px}
   position:relative;
   overflow:hidden;
   border:1px solid rgba(255,255,255,.08);
-  background:#2c3034;
+  background:#000;
   box-shadow:none;
-  color:rgba(238,243,247,.88);
+  color:#fff;
 }
 .footer-shell::before{
   content:"";
@@ -215,9 +215,9 @@ footer{padding:30px 0 46px}
   position:relative;
   overflow:hidden;
   border:1px solid rgba(255,255,255,.08);
-  background:#2c3034;
+  background:#000;
   box-shadow:none;
-  color:rgba(238,243,247,.88);
+  color:#fff;
 }
 .footer-shell::before{
   content:"";
@@ -240,7 +240,7 @@ footer{padding:30px 0 46px}
 }
 .footer-brand p{
   max-width:320px;
-  color:rgba(226,234,241,.78);
+  color:#fff;
   font-size:14px;
   line-height:1.8;
 }
@@ -248,7 +248,7 @@ footer{padding:30px 0 46px}
   color:#ffffff;
 }
 .footer-col a{
-  color:rgba(226,234,241,.82);
+  color:#fff;
   text-decoration:none;
   font-size:14px;
 }
@@ -266,14 +266,14 @@ footer{padding:30px 0 46px}
 }
 .footer-bottom{
   margin:0;
-  color:#46515d;
+  color:#292929;
   font-size:13px;
   line-height:1.6;
   text-align:center;
 }
 .footer-credit{
   margin:0;
-  color:#3f4c59;
+  color:#292929;
   font-size:13px;
   line-height:1.6;
   text-align:center;
@@ -292,10 +292,10 @@ footer{padding:30px 0 46px}
   flex-wrap:wrap;
   gap:10px 16px;
   margin-top:10px;
-  color:#46515d;
+  color:#292929;
   font-size:13px;
 }
-.footer-legal a{color:#46515d;text-decoration:none}
+.footer-legal a{color:#292929;text-decoration:none}
 .footer-legal a:hover{color:var(--red)}
 .form-disclosure{grid-column:1/-1;color:#6b7280;font-size:13px;line-height:1.55}
 .form-disclosure a{color:#aa4238;font-weight:700;text-decoration:underline;text-underline-offset:2px}
@@ -303,9 +303,9 @@ footer{padding:30px 0 46px}
 
 /* === Hours and self-pay SEO additions === */
 .nav-side{display:flex;flex-direction:column;align-items:flex-end;gap:4px;white-space:nowrap}
-.nav-hours{font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:rgba(236,242,247,.76)}
+.nav-hours{font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#fff}
 .hero-hours{display:inline-flex;align-items:center;margin:0 0 18px;padding:10px 14px;border-radius:999px;background:rgba(170,66,56,.10);border:1px solid rgba(170,66,56,.24);color:var(--red);font:800 12px/1.25 'Barlow Condensed',sans-serif;letter-spacing:1.9px;text-transform:uppercase}
-.cash-repair-panel{border:1px solid var(--line);border-radius:32px;background:#ffffff;box-shadow:none;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.cash-repair-panel{border:1px solid var(--line);border-radius:32px;background:#fff;box-shadow:none;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
 .cash-repair-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none}
 .cash-repair-list li{border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.72);padding:14px 16px;color:var(--silver);font:800 12px/1.4 'Barlow Condensed',sans-serif;letter-spacing:1.6px;text-transform:uppercase}
 @media (max-width: 1180px){.cash-repair-panel{grid-template-columns:1fr}.cash-repair-list{grid-template-columns:1fr}}
@@ -314,9 +314,9 @@ footer{padding:30px 0 46px}
 .nav-links .nav-estimate{background:#aa4238;color:#fff !important;box-shadow:none}
 .nav-links .nav-estimate:hover{background:#92392f;color:#fff !important}
 </style>
-<link rel="stylesheet" href="assets/css/matte.css">
-<link rel="stylesheet" href="assets/css/site-navigation.css">
-<script defer src="assets/js/site-navigation.js"></script>
+<link rel="stylesheet" href="assets/css/matte.css?v=20261201-contrast">
+<link rel="stylesheet" href="assets/css/site-navigation.css?v=20261201-contrast">
+<script defer src="assets/js/site-navigation.js?v=20261201-keyboard"></script>
 </head>
 <body>
 <nav>

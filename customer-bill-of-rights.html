@@ -15,15 +15,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;800&family=Barlow+Condensed:wght@500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
 <style>
 :root{
-  --panel:#ffffff;
-  --panel-3:#edf1f4;
+  --panel:#fff;
+  --panel-3:#fff;
   --line:rgba(18,28,45,.10);
   --line-strong:rgba(18,28,45,.18);
-  --text:#16202b;
-  --muted:#5f6975;
+  --text:#000;
+  --muted:#292929;
   --red:#aa4238;
   --red-bright:#aa4238;
-  --silver:#3f4c59;
+  --silver:#000;
   --shadow:0 22px 60px rgba(15,23,42,.10);
   --shadow-soft:0 12px 30px rgba(15,23,42,.08);
   --nav-h:82px;
@@ -32,7 +32,7 @@
 html{scroll-behavior:smooth}
 body{
   font-family:'Barlow',sans-serif;
-  background:#fafbfc;
+  background:#fff;
   color:var(--text);
   overflow-x:hidden;
 }
@@ -42,7 +42,7 @@ img{display:block;max-width:100%}
 nav{
   position:fixed;top:0;left:0;right:0;z-index:1000;
   height:var(--nav-h);
-  background:#2c3034;
+  background:#000;
   border-bottom:1px solid rgba(255,255,255,.08);
   box-shadow:none;
 }
@@ -57,13 +57,13 @@ nav::after{
 .nav-links a:not(.btn){
   text-decoration:none;padding:10px 14px;border-radius:999px;
   font:700 13px/1 'Barlow Condensed',sans-serif;
-  letter-spacing:1.9px;text-transform:uppercase;color:rgba(239,244,248,.84);
+  letter-spacing:1.9px;text-transform:uppercase;color:#fff;
   transition:.22s ease;
 }
 .nav-links a:not(.btn):hover{color:#fff;background:rgba(255,255,255,.10)}
 .nav-side{display:flex;flex-direction:column;align-items:flex-end;gap:4px;white-space:nowrap}
-.nav-phone{font-weight:700;color:rgba(236,242,247,.90)}
-.nav-hours{font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:rgba(236,242,247,.76)}
+.nav-phone{font-weight:700;color:#fff}
+.nav-hours{font:800 11px/1 'Barlow Condensed',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#fff}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:10px;
   min-height:54px;padding:0 24px;border-radius:16px;text-decoration:none;
@@ -78,14 +78,14 @@ nav::after{
 .hero-shell{
   border:1px solid var(--line);
   border-radius:34px;
-  background:#ffffff;
+  background:#fff;
   box-shadow:none;
   overflow:hidden;
   position:relative;
 }
 .hero-shell::before{
   content:"";position:absolute;inset:0;
-  background:rgba(250,249,247,.9);
+  background:#fff;
 }
 .hero-copy{position:relative;z-index:1;padding:42px 48px 40px;max-width:880px}
 .hero-title{
@@ -100,7 +100,7 @@ nav::after{
 .notice-card{
   border:1px solid var(--line);
   border-radius:28px;
-  background:#ffffff;
+  background:#fff;
   box-shadow:none;
   padding:34px 32px;
 }
@@ -125,7 +125,7 @@ nav::after{
 .rate-panel{
   border:1px solid var(--line);
   border-radius:28px;
-  background:#ffffff;
+  background:#fff;
   box-shadow:none;
   overflow:hidden;
   margin-bottom:34px;
@@ -136,12 +136,12 @@ th,td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);pad
 tr:last-child th,tr:last-child td{border-bottom:none}
 th:last-child,td:last-child{border-right:none}
 thead th{
-  background:#2c3034;
+  background:#000;
   color:#fff;
   font:800 13px/1.25 'Barlow Condensed',sans-serif;
   letter-spacing:1.8px;text-transform:uppercase;
 }
-thead .subhead{display:block;margin-top:8px;color:rgba(236,242,247,.72);font:600 13px/1.45 'Barlow',sans-serif;letter-spacing:0;text-transform:none}
+thead .subhead{display:block;margin-top:8px;color:#fff;font:600 13px/1.45 'Barlow',sans-serif;letter-spacing:0;text-transform:none}
 tbody th{
   width:170px;
   background:rgba(255,255,255,.70);
@@ -155,7 +155,7 @@ tbody td{color:var(--muted);font-size:15px;line-height:1.65}
   border-radius:30px;
   padding:38px;
   color:#fff;
-  background:#2c3034;
+  background:#000;
   border:1px solid rgba(255,255,255,.08);
   box-shadow:none;
 }
@@ -166,13 +166,13 @@ tbody td{color:var(--muted);font-size:15px;line-height:1.65}
   letter-spacing:1px;
   margin-bottom:14px;
 }
-.dark-cta p{max-width:790px;color:rgba(236,242,247,.78);font-size:16px;line-height:1.85}
+.dark-cta p{max-width:790px;color:#fff;font-size:16px;line-height:1.85}
 footer{padding:30px 0 46px}
 .footer-shell{
   border:1px solid rgba(255,255,255,.08);
-  background:#2c3034;
+  background:#000;
   box-shadow:none;
-  color:rgba(238,243,247,.88);
+  color:#fff;
   border-radius:28px;
   padding:28px;
   display:grid;
@@ -186,7 +186,7 @@ footer{padding:30px 0 46px}
   background:#3a3736;
 }
 .footer-brand img{height:58px;margin-bottom:14px}
-.footer-brand p,.footer-col a,.footer-col p{color:rgba(226,234,241,.78);font-size:14px;line-height:1.8;text-decoration:none;display:block;margin-bottom:8px}
+.footer-brand p,.footer-col a,.footer-col p{color:#fff;font-size:14px;line-height:1.8;text-decoration:none;display:block;margin-bottom:8px}
 .footer-col h4{font:800 12px/1 'Barlow Condensed',sans-serif;letter-spacing:2.4px;text-transform:uppercase;color:#fff;margin-bottom:14px}
 .footer-col a:hover{color:#fff}
 @media (max-width:900px){
@@ -201,9 +201,9 @@ footer{padding:30px 0 46px}
 .nav-links .nav-estimate{background:#aa4238;color:#fff !important;box-shadow:none}
 .nav-links .nav-estimate:hover{background:#92392f;color:#fff !important}
 </style>
-<link rel="stylesheet" href="assets/css/matte.css">
-<link rel="stylesheet" href="assets/css/site-navigation.css">
-<script defer src="assets/js/site-navigation.js"></script>
+<link rel="stylesheet" href="assets/css/matte.css?v=20261201-contrast">
+<link rel="stylesheet" href="assets/css/site-navigation.css?v=20261201-contrast">
+<script defer src="assets/js/site-navigation.js?v=20261201-keyboard"></script>
 </head>
 <body>
 
