@@ -1,0 +1,37 @@
+:root {
+  --site-bg: #f5f4f1;
+  --bg: #f5f4f1;
+  --panel-2: #f4f3f0;
+  --panel-3: #eeede9;
+  --red: #853b35;
+  --red-bright: #853b35;
+  --shadow: none;
+  --shadow-soft: none;
+}
+.btn, .address-btn, .rental-partner-link, .link-btn, .actions a, .nav-links a.nav-estimate {
+  border-radius: 999px;
+  font: 800 15px/1.25 'Barlow', system-ui, sans-serif;
+  letter-spacing: .01em;
+  text-transform: none;
+  text-align: center;
+}
+.btn-primary, .nav-links a.nav-estimate, .link-primary {
+  background: var(--red);
+  color: white;
+}
+.btn-primary:hover, .nav-links a.nav-estimate:hover, .link-primary:hover {
+  background: #6b302b;
+  color: white;
+}
+.btn-secondary, .address-btn, .rental-partner-link {
+  background: #f6f5f2;
+  border: 1px solid #c5c2bb;
+  color: #302f2c;
+}
+.btn-secondary:hover, .address-btn:hover, .rental-partner-link:hover {background: #e9e7e1; color: #252421}
+:is(a,button,input,textarea,select,[tabindex]):focus-visible {outline: 3px solid #54758a; outline-offset: 3px}
+.service-content {justify-content: flex-end}
+.service-link span, .owner-photo-badge, .faq-item.open .faq-q span:last-child {color: white}
+.footer-col ul, .policy-services {list-style: none; padding: 0}
+.policy-services {display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0}
+.policy-services a {color: inherit}

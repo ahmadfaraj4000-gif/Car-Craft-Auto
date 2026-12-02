@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Car Craft Auto Body | Links</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
@@ -13,8 +13,8 @@
   --panel:#ffffff;
   --text:#16202b;
   --muted:#5f6975;
-  --red:#d52b1e;
-  --red-bright:#f03a2c;
+  --red:#853b35;
+  --red-bright:#853b35;
   --line:rgba(18,28,45,.10);
   --shadow:0 20px 50px rgba(15,23,42,.08);
 }
@@ -23,9 +23,7 @@
 
 body{
   font-family:'Barlow',sans-serif;
-  background:
-    radial-gradient(circle at top left, rgba(213,43,30,.08), transparent 25%),
-    linear-gradient(180deg,#fafbfc,#eef2f5);
+  background:#f5f4f1;
   color:var(--text);
   display:flex;
   justify-content:center;
@@ -46,16 +44,14 @@ body{
   padding:16px;
   border-radius:20px;
 
-  /* 🔥 DARK HEADER-STYLE GRADIENT */
-  background:linear-gradient(180deg, rgba(7,10,14,.97) 0%, rgba(12,17,24,.98) 100%);
+  /* Header surface */
+  background:#222221;
 
   /* subtle border like your nav */
   border:1px solid rgba(255,255,255,.08);
 
   /* layered shadow (depth + premium feel) */
-  box-shadow:
-    0 18px 40px rgba(0,0,0,.45),
-    inset 0 1px 0 rgba(255,255,255,.05);
+  box-shadow:none;
 
   margin-bottom:18px;
 }
@@ -65,9 +61,7 @@ body{
   display:block;
 
   /* 🔥 makes logo pop off dark background */
-  filter:
-    drop-shadow(0 8px 20px rgba(0,0,0,.6))
-    drop-shadow(0 0 10px rgba(213,43,30,.15));
+  filter:none;
 }
 
 /* TITLE */
@@ -104,24 +98,24 @@ body{
   border:1px solid var(--line);
   background:#ffffff;
   color:var(--text);
-  box-shadow:var(--shadow);
+  box-shadow:none;
 }
 
 .link-btn:hover{
   transform:translateY(-2px);
-  box-shadow:0 14px 30px rgba(0,0,0,.12);
+  box-shadow:none;
 }
 
 /* PRIMARY BUTTON (LIKE YOUR SITE CTA) */
 .link-primary{
-  background:linear-gradient(180deg,var(--red-bright),var(--red));
+  background:#853b35;
   color:#fff;
   border:none;
-  box-shadow:0 12px 30px rgba(213,43,30,.25);
+  box-shadow:none;
 }
 
 .link-primary:hover{
-  background:linear-gradient(180deg,#e03d31,#c1261b);
+  background:#70312d;
 }
 
 /* FOOTER */
@@ -144,9 +138,12 @@ body{
 }
 
 .powered-by a:hover{
-  color:#b92218;
+  color:#853b35;
 }
 </style>
+<link rel="stylesheet" href="assets/css/matte.css">
+<link rel="stylesheet" href="assets/css/site-navigation.css">
+<script defer src="assets/js/site-navigation.js"></script>
 </head>
 
 <body>

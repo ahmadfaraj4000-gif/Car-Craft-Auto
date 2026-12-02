@@ -1,13 +1,5 @@
 const CARCRAFT_CONVEX_URL = window.CARCRAFT_CONVEX_URL || ''
 
-function toggleMenu() {
-  const menu = document.getElementById('mobileMenu')
-  const burger = document.querySelector('.hamburger')
-  if (!menu) return
-  const isOpen = menu.classList.toggle('open')
-  if (burger) burger.setAttribute('aria-expanded', String(isOpen))
-}
-
 async function convexMutation(path, args) {
   window.CarCraftTransport.requireSecurePage()
   if (!CARCRAFT_CONVEX_URL) {
