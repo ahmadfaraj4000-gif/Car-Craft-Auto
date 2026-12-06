@@ -168,3 +168,23 @@ nav.site-desktop-nav::after {content:none}
 
 #site-menu[open] .site-menu-scroll { min-height: 0; padding-bottom: clamp(12px, calc(10dvh - 38px), 44px); }
 #site-menu[open] .site-menu-scroll::after { content: none; }
+
+/* Keep the first link at the shared viewport coordinate on every page. */
+#site-menu[open] .site-menu-scroll { padding-top: 0; }
+#site-menu[open] .site-menu-scroll::before {
+  content: "";
+  display: block;
+  flex: 0 0 var(--menu-leading-space, 0px);
+}
+.site-bar .site-social svg, .site-desktop-nav .site-social svg { width: 15.2px; height: 15.2px; }
+#site-menu[open] .site-social svg { width: 25.6px; height: 25.6px; }
+#site-menu[open] .site-menu-close, #site-menu[open] .site-menu-close:is(:hover, :active, :focus, :focus-visible) {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  -webkit-tap-highlight-color: transparent;
+}
+#site-menu[open] .site-menu-close:focus-visible { color: #54758a; }
+#site-menu[open] .site-menu-close:focus-visible::before, #site-menu[open] .site-menu-close:focus-visible::after { height: 3px; }

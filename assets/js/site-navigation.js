@@ -26,6 +26,24 @@
   desktopNav?.classList.add('site-desktop-nav');
 
   const dialog = document.createElement('dialog');
+  // Row-top coordinates in CSS pixels, measured from the visible viewport.
+  const rowPositions = [[667, 60], [750, 99], [812, 140], [844, 163], [932, 230]];
+  function alignFirstMenuRow() {
+    if (!dialog.open) return;
+    const area = dialog.querySelector('.site-menu-scroll');
+    const height = dialog.getBoundingClientRect().height;
+    let top = rowPositions[0][1];
+    for (let i = 1; i < rowPositions.length; i++) {
+      const [low, start] = rowPositions[i - 1];
+      const [high, end] = rowPositions[i];
+      const fraction = Math.max(0, Math.min(1, (height - low) / (high - low)));
+      top += fraction * (end - start);
+    }
+    const space = Math.max(0, top - area.getBoundingClientRect().top);
+    area.style.setProperty('--menu-leading-space', space + 'px');
+  }
+  const rowObserver = new ResizeObserver(alignFirstMenuRow);
+  rowObserver.observe(dialog);
   dialog.id = 'site-menu';
   dialog.setAttribute('aria-label', 'Site navigation');
   dialog.innerHTML = `<div class="site-menu-row">${logo}<button type="button" class="site-menu-close" aria-label="Close menu"></button></div>
@@ -67,6 +85,8 @@
     document.documentElement.classList.add('site-menu-active');
     trigger.setAttribute('aria-expanded', 'true');
     dialog.showModal();
+    alignFirstMenuRow();
+    rowObserver.observe(dialog.querySelector('.site-menu-scroll'), {box: 'border-box'});
     dialog.querySelector('.site-menu-scroll').scrollTop = 0;
     close.focus({preventScroll: true});
   });
