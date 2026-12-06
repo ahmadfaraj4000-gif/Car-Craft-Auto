@@ -191,3 +191,14 @@ nav.site-desktop-nav::after {content:none}
 
 .site-desktop-actions {display:flex;align-items:center;gap:8px;flex:none}
 .site-desktop-nav .site-desktop-actions .nav-links {margin:0}
+
+/* Desktop navigation hover follows RentMeCT's text-color treatment. */
+@media (min-width: 901px) and (hover: hover) and (pointer: fine) {
+  :is(.site-desktop-nav .nav-links a:not(.nav-estimate,.btn)):hover:not(:focus-visible) {
+    color: color-mix(in srgb, var(--red, #ae140a) 60%, white) !important;
+    background: transparent !important;
+    text-decoration: none !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+  }
+}
