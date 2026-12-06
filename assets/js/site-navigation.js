@@ -30,7 +30,7 @@
   dialog.setAttribute('aria-label', 'Site navigation');
   dialog.innerHTML = `<div class="site-menu-row">${logo}<button type="button" class="site-menu-close" aria-label="Close menu"></button></div>
     <div class="site-menu-scroll"><div class="site-menu-links" role="navigation" aria-label="Main navigation"></div>${social}</div>`;
-  dialog.querySelector('.site-menu-scroll').insertAdjacentHTML('beforeend', '<p class="menu-credit"><span>POWERED BY</span> <a href="https://reimagebs.com" target="_blank" rel="noopener noreferrer">REIMAGE</a></p>');
+  dialog.insertAdjacentHTML('beforeend', '<p class="menu-credit"><span>POWERED BY</span> <a href="https://reimagebs.com" target="_blank" rel="noopener noreferrer">REIMAGE</a></p>');
   document.body.append(dialog);
   const linkList = dialog.querySelector('.site-menu-links');
   const source = document.querySelector('#mobile-links')?.content || desktopNav?.querySelector('.nav-links');
