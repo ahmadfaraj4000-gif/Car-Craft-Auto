@@ -9,3 +9,17 @@
 
 body:has(> header.desktop-action-bar) {box-sizing:border-box;padding-top:64px}
 body > header.desktop-action-bar {position:fixed;inset:0 0 auto;display:flex!important;max-width:none;height:60px;z-index:20}
+
+
+/* Match the flat pointer-hover state of RentMeCT's desktop social links. */
+@media (min-width: 901px) and (hover: hover) and (pointer: fine) {
+  :is(header .desktop-customer-actions > a:not(.desktop-primary-action)):hover:not(:focus-visible) {
+    color: inherit !important;
+    background: transparent !important;
+    text-decoration: none !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
