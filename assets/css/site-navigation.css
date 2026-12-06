@@ -176,7 +176,7 @@ nav.site-desktop-nav::after {content:none}
   display: block;
   flex: 0 0 var(--menu-leading-space, 0px);
 }
-.site-bar .site-social svg, .site-desktop-nav .site-social svg { width: 15.2px; height: 15.2px; }
+.site-bar .site-social svg, .site-desktop-nav .site-social svg { width: 19px; height: 19px; }
 #site-menu[open] .site-social svg { width: 25.6px; height: 25.6px; }
 #site-menu[open] .site-menu-close, #site-menu[open] .site-menu-close:is(:hover, :active, :focus, :focus-visible) {
   appearance: none;
