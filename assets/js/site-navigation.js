@@ -62,6 +62,19 @@
     linkList.append(link);
   }
 
+  const estimateLink = desktopNav?.querySelector('.nav-estimate');
+  const estimateItem = estimateLink?.closest('li') || estimateLink;
+  if (estimateItem) {
+    const controls = document.createElement('div');
+    controls.className = 'site-desktop-actions';
+    const actionList = document.createElement(estimateItem.tagName === 'LI' ? 'ul' : 'div');
+    actionList.className = 'nav-links';
+    actionList.append(estimateItem);
+    const profiles = desktopNav.querySelector('.site-social');
+    profiles.before(controls);
+    controls.append(profiles, actionList);
+  }
+
   const trigger = header.querySelector('button');
   const close = dialog.querySelector('button');
   let scrollY = 0;

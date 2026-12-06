@@ -188,3 +188,6 @@ nav.site-desktop-nav::after {content:none}
 }
 #site-menu[open] .site-menu-close:focus-visible { color: #54758a; }
 #site-menu[open] .site-menu-close:focus-visible::before, #site-menu[open] .site-menu-close:focus-visible::after { height: 3px; }
+
+.site-desktop-actions {display:flex;align-items:center;gap:8px;flex:none}
+.site-desktop-nav .site-desktop-actions .nav-links {margin:0}
