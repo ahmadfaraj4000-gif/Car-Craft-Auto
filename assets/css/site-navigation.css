@@ -204,3 +204,21 @@ nav.site-desktop-nav::after {content:none}
     opacity: 1 !important;
   }
 }
+
+@media (min-width: 901px) {
+  .site-desktop-nav > .container { position: relative; }
+  .site-desktop-nav > .container > .nav-links {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    margin: 0;
+  }
+  .site-desktop-nav .nav-side { margin-left: auto; }
+  .site-desktop-nav .site-desktop-actions { margin-left: auto; }
+  .site-desktop-nav .nav-side + .site-desktop-actions { margin-left: 0; }
+}
+@media (min-width: 901px) and (max-width: 1249px) {
+  .site-desktop-nav .nav-side { margin-left: 0; }
+  .site-desktop-nav .nav-side + .site-desktop-actions { margin-left: auto; }
+}
